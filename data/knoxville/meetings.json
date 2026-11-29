@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "knoxville",
-    "generated": "2026-11-28T16:17:25.631Z",
+    "generated": "2026-11-29T16:24:36.781Z",
     "seed": false,
     "counts": {
       "AA": 343,
@@ -9902,7 +9902,7 @@
       "lat": 35.9823812,
       "lng": -83.923517,
       "region": "Knoxville",
-      "notes": null,
+      "notes": "Meeting is located through gate on the backside of the church (on Folsom Ave side), using the door to the immediate right",
       "source": "https://www.etiaa.org/meetings/age-of-miracles/"
     },
     {

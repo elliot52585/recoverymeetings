@@ -1,11 +1,11 @@
 {
   "meta": {
     "city": "denver",
-    "generated": "2026-11-28T16:17:57.429Z",
+    "generated": "2026-11-29T16:25:08.743Z",
     "seed": false,
     "counts": {
       "AA": 1123,
-      "NA": 155,
+      "NA": 156,
       "RD": 15
     },
     "sources": {
@@ -16,7 +16,7 @@
       },
       "NA": {
         "ok": true,
-        "count": 156,
+        "count": 157,
         "source": "https://aggregator.bmltenabled.org/main_server/client_interface/json/?switcher=GetSearchResults&lat_val=39.7392&long_val=-104.9903&geo_width=45&data_field_key=id_bigint,meeting_name,weekday_tinyint,start_time,duration_time,location_text,location_street,location_municipality,location_province,location_postal_code_1,location_info,latitude,longitude,formats,comments,virtual_meeting_link,venue_type"
       },
       "RD": {
@@ -3127,7 +3127,7 @@
       "online": false,
       "hybrid": true,
       "conferenceUrl": "https://us02web.zoom.us/j/88370710297?pwd=rcKv9jnDTe1tTHJmZ3YLMBLRPuLYpf.1",
-      "venue": "NCPC / Hybrid Meeting",
+      "venue": "Nederland Presbyterian Church",
       "address": "210 N Jefferson St",
       "city": "Nederland",
       "state": "Colorado",
@@ -3708,7 +3708,7 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": "Unit 200",
+      "venue": "CCP Longmont",
       "address": "1241 Kimbark Street",
       "city": "Longmont",
       "state": "CO",
@@ -3716,7 +3716,7 @@
       "lat": 40.18077,
       "lng": -105.1012528,
       "region": "Longmont",
-      "notes": null,
+      "notes": "Suite 200",
       "source": "https://na.org/meetingsearch/"
     },
     {
@@ -8029,7 +8029,7 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": "Unit 200",
+      "venue": "CCP Longmont",
       "address": "1241 Kimbark Street",
       "city": "Longmont",
       "state": "CO",
@@ -8037,7 +8037,7 @@
       "lat": 40.18077,
       "lng": -105.1012528,
       "region": "Longmont",
-      "notes": null,
+      "notes": "Suite 200",
       "source": "https://na.org/meetingsearch/"
     },
     {
@@ -12684,7 +12684,7 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": "Unit 200",
+      "venue": "CCP Longmont",
       "address": "1241 Kimbark Street",
       "city": "Longmont",
       "state": "CO",
@@ -12692,7 +12692,7 @@
       "lat": 40.18077,
       "lng": -105.1012528,
       "region": "Longmont",
-      "notes": null,
+      "notes": "Suite 200",
       "source": "https://na.org/meetingsearch/"
     },
     {
@@ -22317,6 +22317,30 @@
       "source": "https://daccaa.org/meetings/into-the-triad-4/"
     },
     {
+      "id": "na-it-works-233064",
+      "fellowship": "NA",
+      "name": "It Works",
+      "day": 4,
+      "time": "19:00",
+      "endTime": "20:00",
+      "types": [
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Pine Street Church",
+      "address": "1237 Pine St",
+      "city": "Boulder",
+      "state": "CO",
+      "zip": "80302",
+      "lat": 40.0204374,
+      "lng": -105.2798682,
+      "region": "Boulder",
+      "notes": "Meets in the basement.",
+      "source": "https://na.org/meetingsearch/"
+    },
+    {
       "id": "na-keep-it-simple-165762",
       "fellowship": "NA",
       "name": "Keep It Simple",
@@ -22532,7 +22556,7 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": "Unit 200",
+      "venue": "CCP Longmont",
       "address": "1241 Kimbark Street",
       "city": "Longmont",
       "state": "CO",
@@ -22540,7 +22564,7 @@
       "lat": 40.18077,
       "lng": -105.1012528,
       "region": "Longmont",
-      "notes": null,
+      "notes": "Suite 200",
       "source": "https://na.org/meetingsearch/"
     },
     {
