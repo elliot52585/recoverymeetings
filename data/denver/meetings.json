@@ -1,11 +1,11 @@
 {
   "meta": {
     "city": "denver",
-    "generated": "2026-11-29T16:25:08.743Z",
+    "generated": "2026-11-30T20:24:45.279Z",
     "seed": false,
     "counts": {
       "AA": 1123,
-      "NA": 156,
+      "NA": 155,
       "RD": 15
     },
     "sources": {
@@ -16,7 +16,7 @@
       },
       "NA": {
         "ok": true,
-        "count": 157,
+        "count": 156,
         "source": "https://aggregator.bmltenabled.org/main_server/client_interface/json/?switcher=GetSearchResults&lat_val=39.7392&long_val=-104.9903&geo_width=45&data_field_key=id_bigint,meeting_name,weekday_tinyint,start_time,duration_time,location_text,location_street,location_municipality,location_province,location_postal_code_1,location_info,latitude,longitude,formats,comments,virtual_meeting_link,venue_type"
       },
       "RD": {
@@ -3517,31 +3517,6 @@
       "region": "Denver",
       "notes": "ID: 830 5650 0284\nPassword: mir2020",
       "source": "https://daccaa.org/meetings/musicians-in-recovery/"
-    },
-    {
-      "id": "na-ready-to-work-57930",
-      "fellowship": "NA",
-      "name": "Ready to Work",
-      "day": 0,
-      "time": "19:00",
-      "endTime": "20:00",
-      "types": [
-        "Open",
-        "Discussion"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Ready to Work",
-      "address": "4747 Table Mesa Dr.",
-      "city": "Boulder",
-      "state": "CO",
-      "zip": "80305",
-      "lat": 39.9862148,
-      "lng": -105.237171,
-      "region": "Boulder",
-      "notes": null,
-      "source": "https://na.org/meetingsearch/"
     },
     {
       "id": "aa-363-881-d0-1900",

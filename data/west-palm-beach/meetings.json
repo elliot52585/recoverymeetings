@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "west-palm-beach",
-    "generated": "2026-11-29T16:27:31.998Z",
+    "generated": "2026-11-30T20:26:51.359Z",
     "seed": false,
     "counts": {
       "AA": 504,
@@ -1338,7 +1338,9 @@
       "day": 0,
       "time": "16:00",
       "endTime": null,
-      "types": [],
+      "types": [
+        "Spanish"
+      ],
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
@@ -2447,7 +2449,9 @@
       "day": 0,
       "time": "20:00",
       "endTime": null,
-      "types": [],
+      "types": [
+        "Spanish"
+      ],
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
@@ -4903,7 +4907,9 @@
       "day": 1,
       "time": "20:00",
       "endTime": null,
-      "types": [],
+      "types": [
+        "Spanish"
+      ],
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
@@ -4979,6 +4985,7 @@
       "types": [
         "Discussion",
         "Open",
+        "Spanish",
         "Speaker"
       ],
       "online": false,
@@ -5255,7 +5262,9 @@
       "day": 1,
       "time": "20:00",
       "endTime": null,
-      "types": [],
+      "types": [
+        "Spanish"
+      ],
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
@@ -8001,7 +8010,9 @@
       "day": 2,
       "time": "20:00",
       "endTime": null,
-      "types": [],
+      "types": [
+        "Spanish"
+      ],
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
@@ -8321,7 +8332,9 @@
       "day": 2,
       "time": "20:00",
       "endTime": null,
-      "types": [],
+      "types": [
+        "Spanish"
+      ],
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
@@ -11021,7 +11034,9 @@
       "day": 3,
       "time": "20:00",
       "endTime": null,
-      "types": [],
+      "types": [
+        "Spanish"
+      ],
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
@@ -11347,7 +11362,9 @@
       "day": 3,
       "time": "20:00",
       "endTime": null,
-      "types": [],
+      "types": [
+        "Spanish"
+      ],
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
@@ -13779,7 +13796,9 @@
       "day": 4,
       "time": "20:00",
       "endTime": null,
-      "types": [],
+      "types": [
+        "Spanish"
+      ],
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
@@ -14109,7 +14128,9 @@
       "day": 4,
       "time": "20:00",
       "endTime": null,
-      "types": [],
+      "types": [
+        "Spanish"
+      ],
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
@@ -16621,7 +16642,9 @@
       "day": 5,
       "time": "20:00",
       "endTime": null,
-      "types": [],
+      "types": [
+        "Spanish"
+      ],
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
@@ -16924,7 +16947,9 @@
       "day": 5,
       "time": "20:00",
       "endTime": null,
-      "types": [],
+      "types": [
+        "Spanish"
+      ],
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
@@ -19173,7 +19198,9 @@
       "day": 6,
       "time": "20:00",
       "endTime": null,
-      "types": [],
+      "types": [
+        "Spanish"
+      ],
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
@@ -19396,7 +19423,9 @@
       "day": 6,
       "time": "20:00",
       "endTime": null,
-      "types": [],
+      "types": [
+        "Spanish"
+      ],
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,

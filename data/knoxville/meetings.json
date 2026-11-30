@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "knoxville",
-    "generated": "2026-11-29T16:24:36.781Z",
+    "generated": "2026-11-30T20:24:14.590Z",
     "seed": false,
     "counts": {
       "AA": 343,
@@ -992,7 +992,7 @@
     {
       "id": "aa-first-164-2-d0-1900",
       "fellowship": "AA",
-      "name": "First 164 Downtoen",
+      "name": "First 164 Downtown",
       "day": 0,
       "time": "19:00",
       "endTime": "20:00",
@@ -9348,7 +9348,6 @@
       "time": "19:00",
       "endTime": "20:00",
       "types": [
-        "Big Book",
         "Closed"
       ],
       "online": false,
