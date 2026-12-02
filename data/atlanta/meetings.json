@@ -1,11 +1,11 @@
 {
   "meta": {
     "city": "atlanta",
-    "generated": "2026-11-30T20:24:32.993Z",
+    "generated": "2026-12-02T04:46:52.814Z",
     "seed": false,
     "counts": {
       "AA": 1378,
-      "NA": 299,
+      "NA": 298,
       "RD": 6
     },
     "sources": {
@@ -15,7 +15,7 @@
       },
       "NA": {
         "ok": true,
-        "count": 299,
+        "count": 298,
         "source": "https://aggregator.bmltenabled.org/main_server/client_interface/json/?switcher=GetSearchResults&lat_val=33.749&long_val=-84.388&geo_width=45&data_field_key=id_bigint,meeting_name,weekday_tinyint,start_time,duration_time,location_text,location_street,location_municipality,location_province,location_postal_code_1,location_info,latitude,longitude,formats,comments,virtual_meeting_link,venue_type"
       },
       "RD": {
@@ -2508,30 +2508,6 @@
       "region": "Acworth",
       "notes": null,
       "source": "https://atlantaaa.org/meetings/sunday-meeting/"
-    },
-    {
-      "id": "na-women-keep-it-real-230352",
-      "fellowship": "NA",
-      "name": "Women Keep It Real",
-      "day": 0,
-      "time": "16:00",
-      "endTime": "17:00",
-      "types": [
-        "RF"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "365 Center, Inc.",
-      "address": "1472 Richard Rd., Ste:2",
-      "city": "Decatur",
-      "state": "GA",
-      "zip": "30032",
-      "lat": 33.7601935,
-      "lng": -84.2452548,
-      "region": "Decatur",
-      "notes": null,
-      "source": "https://na.org/meetingsearch/"
     },
     {
       "id": "na-women-keep-it-real-230734",

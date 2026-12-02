@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "jacksonville",
-    "generated": "2026-11-30T20:26:20.308Z",
+    "generated": "2026-12-02T04:48:44.536Z",
     "seed": false,
     "counts": {
       "AA": 697,
@@ -4126,13 +4126,13 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": null,
-      "address": "207 Palmetto Ave",
+      "venue": "Parish Hall",
+      "address": "400 St Johns Ave",
       "city": null,
       "state": "FL",
       "zip": null,
-      "lat": 29.9914045,
-      "lng": -81.6801412,
+      "lat": 29.9971416,
+      "lng": -81.6778335,
       "region": "Green Cove Springs",
       "notes": "O",
       "source": "https://neflaa.org/meetings/just-for-today/"
@@ -12918,7 +12918,7 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": "400 Saint Johns St, Green Cove Springs 32043",
+      "venue": "Parish Hall",
       "address": "400 St Johns Ave",
       "city": null,
       "state": "FL",

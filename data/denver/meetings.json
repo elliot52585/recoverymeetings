@@ -1,17 +1,17 @@
 {
   "meta": {
     "city": "denver",
-    "generated": "2026-11-30T20:24:45.279Z",
+    "generated": "2026-12-02T04:47:06.340Z",
     "seed": false,
     "counts": {
-      "AA": 1123,
+      "AA": 1114,
       "NA": 155,
       "RD": 15
     },
     "sources": {
       "AA": {
         "ok": true,
-        "count": 1124,
+        "count": 1115,
         "source": "https://daccaa.org/wp-admin/admin-ajax.php?action=meetings"
       },
       "NA": {
@@ -1519,30 +1519,6 @@
       "region": "Aurora",
       "notes": null,
       "source": "https://daccaa.org/meetings/150-389/"
-    },
-    {
-      "id": "aa-194-475-d0-1100",
-      "fellowship": "AA",
-      "name": "Happy Way",
-      "day": 0,
-      "time": "11:00",
-      "endTime": "12:00",
-      "types": [
-        "Open"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Church",
-      "address": "4300 S Lincoln St",
-      "city": null,
-      "state": "CO",
-      "zip": null,
-      "lat": 39.6382498,
-      "lng": -104.9862098,
-      "region": "Englewood",
-      "notes": null,
-      "source": "https://daccaa.org/meetings/194-475/"
     },
     {
       "id": "aa-896-2464-d0-1100",
@@ -3417,30 +3393,6 @@
       "region": "Denver",
       "notes": null,
       "source": "https://daccaa.org/meetings/grupo-renovacon/"
-    },
-    {
-      "id": "aa-194-467-d0-1900",
-      "fellowship": "AA",
-      "name": "Happy Way",
-      "day": 0,
-      "time": "19:00",
-      "endTime": "20:00",
-      "types": [
-        "Closed"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Church",
-      "address": "4300 S Lincoln St",
-      "city": null,
-      "state": "CO",
-      "zip": null,
-      "lat": 39.6382498,
-      "lng": -104.9862098,
-      "region": "Englewood",
-      "notes": null,
-      "source": "https://daccaa.org/meetings/194-467/"
     },
     {
       "id": "aa-into-the-triad-7-d0-1900",
@@ -7104,7 +7056,7 @@
     {
       "id": "rd-rd-cdc-d1-1800",
       "fellowship": "RD",
-      "name": "Recovery Dharma @ CDC Monastery **Not meeting this Monday 11/30/2026**",
+      "name": "Recovery Dharma @ CDC Monastery",
       "day": 1,
       "time": "18:00",
       "endTime": "19:00",
@@ -7734,30 +7686,6 @@
       "region": "Golden",
       "notes": "NE corner (entrance on side of building along 13th St.)",
       "source": "https://na.org/meetingsearch/"
-    },
-    {
-      "id": "aa-194-468-d1-1900",
-      "fellowship": "AA",
-      "name": "Happy Way",
-      "day": 1,
-      "time": "19:00",
-      "endTime": "20:00",
-      "types": [
-        "Open"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Church",
-      "address": "4300 S Lincoln St",
-      "city": null,
-      "state": "CO",
-      "zip": null,
-      "lat": 39.6382498,
-      "lng": -104.9862098,
-      "region": "Englewood",
-      "notes": null,
-      "source": "https://daccaa.org/meetings/194-468/"
     },
     {
       "id": "aa-into-the-triad-d1-1900",
@@ -12370,30 +12298,6 @@
       "region": "Golden",
       "notes": null,
       "source": "https://daccaa.org/meetings/585-1487/"
-    },
-    {
-      "id": "aa-194-469-d2-1900",
-      "fellowship": "AA",
-      "name": "Happy Way",
-      "day": 2,
-      "time": "19:00",
-      "endTime": "20:00",
-      "types": [
-        "Closed"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Church",
-      "address": "4300 S Lincoln St",
-      "city": null,
-      "state": "CO",
-      "zip": null,
-      "lat": 39.6382498,
-      "lng": -104.9862098,
-      "region": "Englewood",
-      "notes": null,
-      "source": "https://daccaa.org/meetings/194-469/"
     },
     {
       "id": "aa-into-the-triad-2-d2-1900",
@@ -17211,30 +17115,6 @@
       "region": "Englewood",
       "notes": null,
       "source": "https://daccaa.org/meetings/group-of-drunks/"
-    },
-    {
-      "id": "aa-194-470-d3-1900",
-      "fellowship": "AA",
-      "name": "Happy Way",
-      "day": 3,
-      "time": "19:00",
-      "endTime": "20:00",
-      "types": [
-        "Open"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Church",
-      "address": "4300 S Lincoln St",
-      "city": null,
-      "state": "CO",
-      "zip": null,
-      "lat": 39.6382498,
-      "lng": -104.9862098,
-      "region": "Englewood",
-      "notes": null,
-      "source": "https://daccaa.org/meetings/194-470/"
     },
     {
       "id": "aa-into-the-triad-3-d3-1900",
@@ -22244,30 +22124,6 @@
       "source": "https://daccaa.org/meetings/grassroots-seedlings/"
     },
     {
-      "id": "aa-194-471-d4-1900",
-      "fellowship": "AA",
-      "name": "Happy Way",
-      "day": 4,
-      "time": "19:00",
-      "endTime": "20:00",
-      "types": [
-        "Closed"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Church",
-      "address": "4300 S Lincoln St",
-      "city": null,
-      "state": "CO",
-      "zip": null,
-      "lat": 39.6382498,
-      "lng": -104.9862098,
-      "region": "Englewood",
-      "notes": null,
-      "source": "https://daccaa.org/meetings/194-471/"
-    },
-    {
       "id": "aa-into-the-triad-4-d4-1900",
       "fellowship": "AA",
       "name": "Into The Triad",
@@ -26669,30 +26525,6 @@
       "source": "https://daccaa.org/meetings/161-410/"
     },
     {
-      "id": "aa-194-472-d5-1900",
-      "fellowship": "AA",
-      "name": "Happy Way",
-      "day": 5,
-      "time": "19:00",
-      "endTime": "20:00",
-      "types": [
-        "Open"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Church",
-      "address": "4300 S Lincoln St",
-      "city": null,
-      "state": "CO",
-      "zip": null,
-      "lat": 39.6382498,
-      "lng": -104.9862098,
-      "region": "Englewood",
-      "notes": null,
-      "source": "https://daccaa.org/meetings/194-472/"
-    },
-    {
       "id": "aa-773-1978-d5-1900",
       "fellowship": "AA",
       "name": "Here's HOW",
@@ -29262,30 +29094,6 @@
       "source": "https://daccaa.org/meetings/177-441/"
     },
     {
-      "id": "aa-194-473-d6-0900",
-      "fellowship": "AA",
-      "name": "Happy Way",
-      "day": 6,
-      "time": "09:00",
-      "endTime": "10:00",
-      "types": [
-        "Open"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Church",
-      "address": "4300 S Lincoln St",
-      "city": null,
-      "state": "CO",
-      "zip": null,
-      "lat": 39.6382498,
-      "lng": -104.9862098,
-      "region": "Englewood",
-      "notes": null,
-      "source": "https://daccaa.org/meetings/194-473/"
-    },
-    {
       "id": "aa-its-not-you-d6-0900",
       "fellowship": "AA",
       "name": "It's Not You",
@@ -30637,31 +30445,6 @@
       "region": "Denver",
       "notes": null,
       "source": "https://daccaa.org/meetings/574-2479/"
-    },
-    {
-      "id": "aa-194-1083-d6-1400",
-      "fellowship": "AA",
-      "name": "Happy Way",
-      "day": 6,
-      "time": "14:00",
-      "endTime": "15:00",
-      "types": [
-        "Beginner",
-        "Open"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Church",
-      "address": "4300 S Lincoln St",
-      "city": null,
-      "state": "CO",
-      "zip": null,
-      "lat": 39.6382498,
-      "lng": -104.9862098,
-      "region": "Englewood",
-      "notes": null,
-      "source": "https://daccaa.org/meetings/194-1083/"
     },
     {
       "id": "aa-aug-38-d6-1500",
