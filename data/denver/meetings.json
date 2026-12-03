@@ -1,17 +1,17 @@
 {
   "meta": {
     "city": "denver",
-    "generated": "2026-12-02T04:47:06.340Z",
+    "generated": "2026-12-03T09:15:46.362Z",
     "seed": false,
     "counts": {
-      "AA": 1114,
+      "AA": 1111,
       "NA": 155,
       "RD": 15
     },
     "sources": {
       "AA": {
         "ok": true,
-        "count": 1115,
+        "count": 1112,
         "source": "https://daccaa.org/wp-admin/admin-ajax.php?action=meetings"
       },
       "NA": {
@@ -20,9 +20,8 @@
         "source": "https://aggregator.bmltenabled.org/main_server/client_interface/json/?switcher=GetSearchResults&lat_val=39.7392&long_val=-104.9903&geo_width=45&data_field_key=id_bigint,meeting_name,weekday_tinyint,start_time,duration_time,location_text,location_street,location_municipality,location_province,location_postal_code_1,location_info,latitude,longitude,formats,comments,virtual_meeting_link,venue_type"
       },
       "RD": {
-        "ok": true,
-        "count": 15,
-        "source": "https://recoverydharma.org/wp-admin/admin-ajax.php?action=meetings"
+        "ok": false,
+        "error": "all TSML feeds failed: recoverydharma.org/wp-admin/admin-ajax.p — HTTP 403"
       }
     }
   },
@@ -13630,30 +13629,6 @@
       "source": "https://daccaa.org/meetings/431-972/"
     },
     {
-      "id": "aa-closing-time-d2-2100",
-      "fellowship": "AA",
-      "name": "Closing Time",
-      "day": 2,
-      "time": "21:00",
-      "endTime": "22:00",
-      "types": [
-        "Open"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Club",
-      "address": "10576 W Alameda Ave STE 2",
-      "city": null,
-      "state": "CO",
-      "zip": null,
-      "lat": 39.7104243,
-      "lng": -105.1164208,
-      "region": "Lakewood",
-      "notes": null,
-      "source": "https://daccaa.org/meetings/closing-time/"
-    },
-    {
       "id": "na-blues-breakers-19661",
       "fellowship": "NA",
       "name": "Blues Breakers",
@@ -25595,31 +25570,6 @@
       "source": "https://daccaa.org/meetings/sep-43/"
     },
     {
-      "id": "aa-530-to-freedom-d5-1730",
-      "fellowship": "AA",
-      "name": "5:30 to Freedom",
-      "day": 5,
-      "time": "17:30",
-      "endTime": "18:30",
-      "types": [
-        "Discussion",
-        "Open"
-      ],
-      "online": true,
-      "hybrid": false,
-      "conferenceUrl": "https://zoom.us/j/6093776070",
-      "venue": null,
-      "address": "Denver",
-      "city": null,
-      "state": "CO",
-      "zip": null,
-      "lat": 39.5350229,
-      "lng": -105.1492869,
-      "region": "Littleton",
-      "notes": "Join Online: 609 377 6070\n\nPass: Daat2020",
-      "source": "https://daccaa.org/meetings/530-to-freedom/"
-    },
-    {
       "id": "aa-629-1573-d5-1730",
       "fellowship": "AA",
       "name": "Always Hope",
@@ -27804,31 +27754,6 @@
       "region": "Westminster",
       "notes": "JOIN VIA ZOOM at Noon and 8:30 pm meetings.\nMeeting ID: 572 587 9228\nPassword: 505568\nMeeting online",
       "source": "https://daccaa.org/meetings/431-977/"
-    },
-    {
-      "id": "aa-friday-night-light-d5-2100",
-      "fellowship": "AA",
-      "name": "AA After Dark",
-      "day": 5,
-      "time": "21:00",
-      "endTime": "22:00",
-      "types": [
-        "Candlelight",
-        "Open"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Club",
-      "address": "3737 S Broadway",
-      "city": null,
-      "state": "CO",
-      "zip": null,
-      "lat": 39.6488995,
-      "lng": -104.988051,
-      "region": "Englewood",
-      "notes": null,
-      "source": "https://daccaa.org/meetings/friday-night-light/"
     },
     {
       "id": "na-blues-breakers-86177",
