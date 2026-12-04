@@ -1,17 +1,17 @@
 {
   "meta": {
     "city": "knoxville",
-    "generated": "2026-12-03T09:14:59.573Z",
+    "generated": "2026-12-04T16:08:37.861Z",
     "seed": false,
     "counts": {
-      "AA": 343,
+      "AA": 344,
       "NA": 94,
       "RD": 5
     },
     "sources": {
       "AA": {
         "ok": true,
-        "count": 343,
+        "count": 344,
         "source": "https://www.etiaa.org/wp-admin/admin-ajax.php?action=meetings"
       },
       "NA": {
@@ -20,8 +20,9 @@
         "source": "https://aggregator.bmltenabled.org/main_server/client_interface/json/?switcher=GetSearchResults&lat_val=35.9606&long_val=-83.9207&geo_width=45&data_field_key=id_bigint,meeting_name,weekday_tinyint,start_time,duration_time,location_text,location_street,location_municipality,location_province,location_postal_code_1,location_info,latitude,longitude,formats,comments,virtual_meeting_link,venue_type"
       },
       "RD": {
-        "ok": false,
-        "error": "all TSML feeds failed: recoverydharma.org/wp-admin/admin-ajax.p — HTTP 403"
+        "ok": true,
+        "count": 5,
+        "source": "https://recoverydharma.org/wp-admin/admin-ajax.php?action=meetings"
       }
     }
   },
@@ -1596,7 +1597,7 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": null,
+      "venue": "2315 Martin Luther King Jr Ave",
       "address": "2315 Martin Luther King Jr Ave",
       "city": null,
       "state": "TN",
@@ -3389,7 +3390,7 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": null,
+      "venue": "2315 Martin Luther King Jr Ave",
       "address": "2315 Martin Luther King Jr Ave",
       "city": null,
       "state": "TN",
@@ -4527,7 +4528,7 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": null,
+      "venue": "316 Trenton St",
       "address": "316 Trenton St",
       "city": null,
       "state": "TN",
@@ -5044,7 +5045,7 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": null,
+      "venue": "2315 Martin Luther King Jr Ave",
       "address": "2315 Martin Luther King Jr Ave",
       "city": null,
       "state": "TN",
@@ -6589,7 +6590,7 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": null,
+      "venue": "2315 Martin Luther King Jr Ave",
       "address": "2315 Martin Luther King Jr Ave",
       "city": null,
       "state": "TN",
@@ -8399,7 +8400,7 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": null,
+      "venue": "2315 Martin Luther King Jr Ave",
       "address": "2315 Martin Luther King Jr Ave",
       "city": null,
       "state": "TN",
@@ -8979,6 +8980,30 @@
       "region": "Knoxville",
       "notes": "Zoom ID 86755702076 Key 865423",
       "source": "https://www.etiaa.org/meetings/happy-hour-6/"
+    },
+    {
+      "id": "aa-i-need-a-meeting-d5-1730",
+      "fellowship": "AA",
+      "name": "I Need a Meeting",
+      "day": 5,
+      "time": "17:30",
+      "endTime": "18:30",
+      "types": [
+        "Closed"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "City of Friendsville Community Center",
+      "address": "City of Friendsville Community Center",
+      "city": null,
+      "state": "TN",
+      "zip": null,
+      "lat": 35.7608891,
+      "lng": -84.1341406,
+      "region": "Friendsville",
+      "notes": null,
+      "source": "https://www.etiaa.org/meetings/i-need-a-meeting/"
     },
     {
       "id": "aa-primary-purpose-7-d5-1730",
@@ -9918,7 +9943,7 @@
       "online": true,
       "hybrid": false,
       "conferenceUrl": "https://zoom.us/j/3969423627",
-      "venue": null,
+      "venue": "Online",
       "address": "Johnson City",
       "city": null,
       "state": "TN",
@@ -10203,7 +10228,7 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": null,
+      "venue": "2315 Martin Luther King Jr Ave",
       "address": "2315 Martin Luther King Jr Ave",
       "city": null,
       "state": "TN",

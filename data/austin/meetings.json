@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "austin",
-    "generated": "2026-12-03T09:16:09.081Z",
+    "generated": "2026-12-04T16:09:27.408Z",
     "seed": false,
     "counts": {
       "NA": 94,
@@ -18,8 +18,9 @@
         "source": "https://aggregator.bmltenabled.org/main_server/client_interface/json/?switcher=GetSearchResults&lat_val=30.2672&long_val=-97.7431&geo_width=45&data_field_key=id_bigint,meeting_name,weekday_tinyint,start_time,duration_time,location_text,location_street,location_municipality,location_province,location_postal_code_1,location_info,latitude,longitude,formats,comments,virtual_meeting_link,venue_type"
       },
       "RD": {
-        "ok": false,
-        "error": "all TSML feeds failed: recoverydharma.org/wp-admin/admin-ajax.p — HTTP 403"
+        "ok": true,
+        "count": 5,
+        "source": "https://recoverydharma.org/wp-admin/admin-ajax.php?action=meetings"
       }
     }
   },
@@ -575,15 +576,15 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": "The 1006 Building",
-      "address": "1006 Alley A St",
+      "venue": "Galilee Building, Calvary Episcopal Church",
+      "address": "603 Spring St",
       "city": null,
       "state": "TX",
       "zip": null,
-      "lat": 30.1108123,
-      "lng": -97.3208283,
+      "lat": 30.1111876,
+      "lng": -97.320717,
       "region": "Texas",
-      "notes": "Parking Information: Very limited parking is available directly in front of the building. Additional parking is available along Spring St. and in the Bastrop Public Library parking lot at Spring St and Church St.",
+      "notes": "Parking is available in the Bastrop Public\nLibrary parking lot at Spring St. and Church\nSt. and along Spring Street and Alley A.\n\n**Finding the meeting room:\nFrom the Library parking lot at Spring St &\nChurch St, follow the sidewalk into the\ncourtyard behind the sanctuary. Enter the\nGalilee Building on your right and follow the\nhallway to the end. Meeting room is on your left.",
       "source": "https://recoverydharma.org/meetings/recovery-dharma-bastrop/"
     },
     {

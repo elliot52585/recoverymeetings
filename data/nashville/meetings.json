@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "nashville",
-    "generated": "2026-12-03T09:14:36.447Z",
+    "generated": "2026-12-04T16:08:23.206Z",
     "seed": false,
     "counts": {
       "AA": 871,
@@ -49,8 +49,9 @@
         "source": "curated"
       },
       "RD": {
-        "ok": false,
-        "error": "all TSML feeds failed: recoverydharma.org/wp-admin/admin-ajax.p — HTTP 403"
+        "ok": true,
+        "count": 4,
+        "source": "https://recoverydharma.org/wp-admin/admin-ajax.php?action=meetings"
       },
       "SLAA": {
         "ok": true,
