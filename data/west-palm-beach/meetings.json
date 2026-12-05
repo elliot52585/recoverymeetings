@@ -1,17 +1,17 @@
 {
   "meta": {
     "city": "west-palm-beach",
-    "generated": "2026-12-04T16:11:17.781Z",
+    "generated": "2026-12-05T16:31:18.092Z",
     "seed": false,
     "counts": {
-      "AA": 504,
+      "AA": 505,
       "NA": 266,
       "RD": 5
     },
     "sources": {
       "AA": {
         "ok": true,
-        "count": 505,
+        "count": 506,
         "source": "https://aa-palmbeachcounty.org/wp-admin/admin-ajax.php?action=meetings"
       },
       "NA": {
@@ -3829,6 +3829,33 @@
       "source": "https://na.org/meetingsearch/"
     },
     {
+      "id": "aa-where-love-is-served-d1-1730",
+      "fellowship": "AA",
+      "name": "Where Love is Served",
+      "day": 1,
+      "time": "17:30",
+      "endTime": "18:30",
+      "types": [
+        "Big Book",
+        "Discussion",
+        "Open",
+        "Women"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Ocean Cay Park",
+      "address": "2188 Marcinski Rd",
+      "city": null,
+      "state": "FL",
+      "zip": null,
+      "lat": 26.8953166,
+      "lng": -80.0583601,
+      "region": "Jupiter",
+      "notes": "W, OD, BB",
+      "source": "https://aapalmbeachcounty.org/meetings/where-love-is-served/"
+    },
+    {
       "id": "aa-big-book-step-study-d1-1800",
       "fellowship": "AA",
       "name": "Big Book Step Study",
@@ -3978,33 +4005,6 @@
       "region": "Wellington",
       "notes": "OD",
       "source": "https://aapalmbeachcounty.org/meetings/wellington-happy-hour/"
-    },
-    {
-      "id": "aa-where-love-is-served-d1-1800",
-      "fellowship": "AA",
-      "name": "Where Love is Served",
-      "day": 1,
-      "time": "18:00",
-      "endTime": "19:00",
-      "types": [
-        "Big Book",
-        "Discussion",
-        "Open",
-        "Women"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Ocean Cay Park",
-      "address": "2188 Marcinski Rd",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 26.8953166,
-      "lng": -80.0583601,
-      "region": "Jupiter",
-      "notes": "W, OD, BB",
-      "source": "https://aapalmbeachcounty.org/meetings/where-love-is-served/"
     },
     {
       "id": "aa-as-bills-sees-it-wpb-d1-1830",
@@ -18937,6 +18937,30 @@
       "source": "https://aapalmbeachcounty.org/meetings/lets-get-better-together-2/"
     },
     {
+      "id": "aa-5-change-d6-1900",
+      "fellowship": "AA",
+      "name": "5 & Change",
+      "day": 6,
+      "time": "19:00",
+      "endTime": "20:00",
+      "types": [
+        "Speaker"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Club Oasis",
+      "address": "10859 Prosperity Farms Rd",
+      "city": null,
+      "state": "FL",
+      "zip": null,
+      "lat": 26.8351577,
+      "lng": -80.0730593,
+      "region": "Palm Beach Gardens",
+      "notes": "Speakers have 5 years or more of continuous sobriety and then we open up for discussion",
+      "source": "https://aapalmbeachcounty.org/meetings/5-change/"
+    },
+    {
       "id": "na-got-recovery-173737",
       "fellowship": "NA",
       "name": "Got Recovery",
@@ -19523,7 +19547,6 @@
       "endTime": "22:00",
       "types": [
         "Discussion",
-        "Literature",
         "Open"
       ],
       "online": false,

@@ -1,11 +1,11 @@
 {
   "meta": {
     "city": "atlanta",
-    "generated": "2026-12-04T16:08:56.646Z",
+    "generated": "2026-12-05T16:28:47.311Z",
     "seed": false,
     "counts": {
       "AA": 1378,
-      "NA": 298,
+      "NA": 297,
       "RD": 6
     },
     "sources": {
@@ -15,7 +15,7 @@
       },
       "NA": {
         "ok": true,
-        "count": 298,
+        "count": 297,
         "source": "https://aggregator.bmltenabled.org/main_server/client_interface/json/?switcher=GetSearchResults&lat_val=33.749&long_val=-84.388&geo_width=45&data_field_key=id_bigint,meeting_name,weekday_tinyint,start_time,duration_time,location_text,location_street,location_municipality,location_province,location_postal_code_1,location_info,latitude,longitude,formats,comments,virtual_meeting_link,venue_type"
       },
       "RD": {
@@ -9766,31 +9766,6 @@
       "lng": -84.2905218,
       "region": "Roswell",
       "notes": null,
-      "source": "https://na.org/meetingsearch/"
-    },
-    {
-      "id": "na-one-is-too-many-group-59553",
-      "fellowship": "NA",
-      "name": "One Is Too Many Group",
-      "day": 1,
-      "time": "19:00",
-      "endTime": "20:00",
-      "types": [
-        "Open",
-        "ENG"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Northminister Presbyterian Church",
-      "address": "2400 Old Alabama Rd",
-      "city": "Roswell",
-      "state": "GA",
-      "zip": "30076",
-      "lat": 34.023912,
-      "lng": -84.290589,
-      "region": "Roswell",
-      "notes": "GA-400 N. to EXIT 7A. Left on Old Alabama Rd. Church on left.",
       "source": "https://na.org/meetingsearch/"
     },
     {
@@ -35405,8 +35380,7 @@
       "time": "19:00",
       "endTime": "20:00",
       "types": [
-        "Discussion",
-        "Open"
+        "LIT"
       ],
       "online": false,
       "hybrid": false,
@@ -36233,7 +36207,7 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": "Hillside United Methodist Church",
+      "venue": "Hillside Church",
       "address": "4474 Towne Lake Pkwy",
       "city": "Woodstock",
       "state": "GA",

@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "denver",
-    "generated": "2026-12-04T16:09:09.292Z",
+    "generated": "2026-12-05T16:29:00.054Z",
     "seed": false,
     "counts": {
       "AA": 1111,
@@ -16612,7 +16612,7 @@
       "lat": 39.6812066,
       "lng": -104.9455019,
       "region": "Denver",
-      "notes": null,
+      "notes": "Construction detour. Meeting open. From University, take Evans or Buchtel east and turn left on St. Paul. From Colorado Blvd., take Evans west and turn right on St. Paul. From either direction, turn right on Jewell, then right on Monroe to the meeting lot. Local access is open at Jewell and Monroe.",
       "source": "https://na.org/meetingsearch/"
     },
     {

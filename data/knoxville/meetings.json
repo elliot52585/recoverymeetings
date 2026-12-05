@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "knoxville",
-    "generated": "2026-12-04T16:08:37.861Z",
+    "generated": "2026-12-05T16:28:26.942Z",
     "seed": false,
     "counts": {
       "AA": 344,
@@ -7324,7 +7324,7 @@
       "name": "VOL Group",
       "day": 4,
       "time": "17:30",
-      "endTime": "18:30",
+      "endTime": "19:00",
       "types": [
         "Discussion",
         "Open",
@@ -9372,7 +9372,8 @@
       "time": "19:00",
       "endTime": "20:00",
       "types": [
-        "Closed"
+        "Closed",
+        "Discussion"
       ],
       "online": false,
       "hybrid": false,
@@ -10996,7 +10997,6 @@
       "time": "19:00",
       "endTime": "20:00",
       "types": [
-        "Discussion",
         "Open",
         "Speaker"
       ],
