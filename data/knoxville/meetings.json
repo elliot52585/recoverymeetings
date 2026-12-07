@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "knoxville",
-    "generated": "2026-12-06T16:29:16.843Z",
+    "generated": "2026-12-07T20:54:49.265Z",
     "seed": false,
     "counts": {
       "AA": 343,
@@ -6197,7 +6197,7 @@
       "lat": 35.9974637,
       "lng": -83.9184869,
       "region": "Knoxville",
-      "notes": "The meeting start time on the schedule states 6:30pm...however, I discovered that this is misinformation from misinformed people. The meeting starts at 7:00pm and nobody from the group communicated with the area to change it.",
+      "notes": null,
       "source": "https://na.org/meetingsearch/"
     },
     {
@@ -9125,7 +9125,7 @@
     {
       "id": "aa-love-at-the-bottom-d5-1800",
       "fellowship": "AA",
-      "name": "Love at the Bottom",
+      "name": "Love at the Bottom (2nd & 4th Fridays only)",
       "day": 5,
       "time": "18:00",
       "endTime": "19:00",
@@ -9433,7 +9433,7 @@
     {
       "id": "aa-get-in-the-car-d5-1900",
       "fellowship": "AA",
-      "name": "Get in the Car - Second Friday of the Month",
+      "name": "Get in the Car (2nd Friday only)",
       "day": 5,
       "time": "19:00",
       "endTime": "20:00",
@@ -10984,7 +10984,7 @@
     {
       "id": "aa-back-to-basics-15-d6-1900",
       "fellowship": "AA",
-      "name": "Back to Basics",
+      "name": "Back to Basics (1st Saturday only)",
       "day": 6,
       "time": "19:00",
       "endTime": "20:00",

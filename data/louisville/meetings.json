@@ -1,17 +1,17 @@
 {
   "meta": {
     "city": "louisville",
-    "generated": "2026-12-06T16:29:45.082Z",
+    "generated": "2026-12-07T20:55:15.535Z",
     "seed": false,
     "counts": {
-      "AA": 544,
+      "AA": 545,
       "NA": 85,
       "RD": 3
     },
     "sources": {
       "AA": {
         "ok": true,
-        "count": 544,
+        "count": 545,
         "source": "https://loukyaa.org/wp-admin/admin-ajax.php?action=meetings"
       },
       "NA": {
@@ -6862,6 +6862,31 @@
       "region": "Louisville",
       "notes": "Entrance C",
       "source": "https://loukyaa.org/meetings/spiritual-underground-group/"
+    },
+    {
+      "id": "aa-tnt-d2-1930",
+      "fellowship": "AA",
+      "name": "TNT",
+      "day": 2,
+      "time": "19:30",
+      "endTime": "20:30",
+      "types": [
+        "Open",
+        "Speaker"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Nazerine Church Parkwood",
+      "address": "950 Potters Ln",
+      "city": null,
+      "state": "KY",
+      "zip": null,
+      "lat": 38.3328894,
+      "lng": -85.7741252,
+      "region": "Clark County, IN",
+      "notes": null,
+      "source": "https://loukyaa.org/meetings/tnt/"
     },
     {
       "id": "aa-u-turn-group-d2-1930",
@@ -16634,10 +16659,10 @@
       "city": null,
       "state": "KY",
       "zip": null,
-      "lat": 38.3329417,
-      "lng": -85.7740735,
+      "lat": 38.3328894,
+      "lng": -85.7741252,
       "region": "Clark County, IN",
-      "notes": "999999",
+      "notes": null,
       "source": "https://loukyaa.org/meetings/sellersburg-group/"
     },
     {

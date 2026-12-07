@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "fort-lauderdale",
-    "generated": "2026-12-06T16:31:58.772Z",
+    "generated": "2026-12-07T20:57:24.708Z",
     "seed": false,
     "counts": {
       "NA": 466,
@@ -7187,6 +7187,33 @@
       "source": "https://na.org/meetingsearch/"
     },
     {
+      "id": "na-beginner-s-meeting-148258",
+      "fellowship": "NA",
+      "name": "Beginner's Meeting",
+      "day": 3,
+      "time": "22:00",
+      "endTime": "23:00",
+      "types": [
+        "BEG",
+        "Discussion",
+        "Open",
+        "L"
+      ],
+      "online": true,
+      "hybrid": false,
+      "conferenceUrl": "https://us02web.zoom.us/j/263386705?pwd=WHh2cytzb1I3Um1Wdk1CYnJZS0ZTQT09",
+      "venue": null,
+      "address": null,
+      "city": "Fort Lauderdale",
+      "state": "Trinidad and Tobago",
+      "zip": null,
+      "lat": 26.1224386,
+      "lng": -80.1373174,
+      "region": "Fort Lauderdale",
+      "notes": null,
+      "source": "https://na.org/meetingsearch/"
+    },
+    {
       "id": "na-last-call-22807",
       "fellowship": "NA",
       "name": "Last Call",
@@ -10722,32 +10749,6 @@
       "lng": -80.3090874,
       "region": "South Miami",
       "notes": "Albrecht Hall",
-      "source": "https://na.org/meetingsearch/"
-    },
-    {
-      "id": "na-the-wich-group-148258",
-      "fellowship": "NA",
-      "name": "The Wich Group",
-      "day": 5,
-      "time": "23:55",
-      "endTime": "00:55",
-      "types": [
-        "Discussion",
-        "Open",
-        "L"
-      ],
-      "online": true,
-      "hybrid": false,
-      "conferenceUrl": "https://us02web.zoom.us/j/263386705?pwd=WHh2cytzb1I3Um1Wdk1CYnJZS0ZTQT09",
-      "venue": null,
-      "address": null,
-      "city": "Fort Lauderdale",
-      "state": "Trinidad and Tobago",
-      "zip": null,
-      "lat": 26.1224386,
-      "lng": -80.1373174,
-      "region": "Fort Lauderdale",
-      "notes": null,
       "source": "https://na.org/meetingsearch/"
     },
     {
