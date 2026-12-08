@@ -1,17 +1,17 @@
 {
   "meta": {
     "city": "denver",
-    "generated": "2026-12-07T20:55:21.988Z",
+    "generated": "2026-12-08T19:39:25.217Z",
     "seed": false,
     "counts": {
-      "AA": 1111,
+      "AA": 1112,
       "NA": 155,
       "RD": 15
     },
     "sources": {
       "AA": {
         "ok": true,
-        "count": 1112,
+        "count": 1113,
         "source": "https://daccaa.org/wp-admin/admin-ajax.php?action=meetings"
       },
       "NA": {
@@ -7406,6 +7406,32 @@
       "region": "Highlands Ranch",
       "notes": "Join Us Via Zoom ID: 821 4403 5036\nPass: 637623",
       "source": "https://daccaa.org/meetings/womens-tribe-303/"
+    },
+    {
+      "id": "aa-our-basic-text-d1-1830",
+      "fellowship": "AA",
+      "name": "Our Basic Text",
+      "day": 1,
+      "time": "18:30",
+      "endTime": "19:30",
+      "types": [
+        "Closed",
+        "Literature",
+        "Men"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Church",
+      "address": "690 Colorado Blvd",
+      "city": null,
+      "state": "CO",
+      "zip": null,
+      "lat": 39.7269374,
+      "lng": -104.9402543,
+      "region": "Denver",
+      "notes": null,
+      "source": "https://daccaa.org/meetings/our-basic-text/"
     },
     {
       "id": "aa-pathway-d1-1830",
