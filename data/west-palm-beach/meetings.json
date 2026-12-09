@@ -1,17 +1,17 @@
 {
   "meta": {
     "city": "west-palm-beach",
-    "generated": "2026-12-08T19:41:42.283Z",
+    "generated": "2026-12-09T22:39:19.904Z",
     "seed": false,
     "counts": {
-      "AA": 505,
+      "AA": 506,
       "NA": 266,
       "RD": 5
     },
     "sources": {
       "AA": {
         "ok": true,
-        "count": 506,
+        "count": 507,
         "source": "https://aa-palmbeachcounty.org/wp-admin/admin-ajax.php?action=meetings"
       },
       "NA": {
@@ -178,7 +178,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "ID: 674 266 406\nPassword: 816009",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/gmg-zoom/"
     },
     {
@@ -203,7 +203,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "OD",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/5758/"
     },
     {
@@ -352,7 +352,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "Closed Meeting",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/primary-purpose-gardens-7/"
     },
     {
@@ -494,7 +494,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "Men, C, D",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/mens-tired-of-the-beating-meeting/"
     },
     {
@@ -933,7 +933,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OS",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/prime-time-group/"
     },
     {
@@ -1029,7 +1029,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "OD, HP",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/lunch-bunch-group/"
     },
     {
@@ -1228,7 +1228,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "BB, O, D",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/line-by-line/"
     },
     {
@@ -1304,7 +1304,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "Beginner, Open Discussion",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/330-courtyard-beginners-meeting/"
     },
     {
@@ -1328,7 +1328,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "Live and On-Line\nMeeting ID: 753 045 8840\nPasscode: r2f76K\n\nBB, OD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/happy-hour-meeting/"
     },
     {
@@ -1505,7 +1505,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD, HF",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/after-hours-group/"
     },
     {
@@ -1530,7 +1530,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "O, D\nIn the Serenity Room",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/all-for-1-1-for-all/"
     },
     {
@@ -1759,7 +1759,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "In the Serenity Room",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/3rd-step-expect-a-miracle/"
     },
     {
@@ -1960,7 +1960,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "O, D",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/sunday-aa/"
     },
     {
@@ -2238,7 +2238,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "OS, HP",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/central-group/"
     },
     {
@@ -2488,7 +2488,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "O, BB",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/beginners-big-book/"
     },
     {
@@ -2868,7 +2868,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "ID: 674266406\nPassword: 816009",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/gmg-zoom-2/"
     },
     {
@@ -2893,7 +2893,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "OD",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/good-morning-group-2/"
     },
     {
@@ -3017,7 +3017,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "Closed Meeting",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/primary-purpose-gardens/"
     },
     {
@@ -3138,7 +3138,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "CD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/tell-it-like-it-is-group-men/"
     },
     {
@@ -3269,7 +3269,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "C, W, SS",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/weve-found-the-way-women/"
     },
     {
@@ -3316,7 +3316,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "OD, HP",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/lunch-bunch-group-2/"
     },
     {
@@ -3417,7 +3417,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/old-timers-meeting/"
     },
     {
@@ -3576,7 +3576,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "B, OD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/330-courtyard-beginners-meeting-2/"
     },
     {
@@ -3598,7 +3598,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "On Line\nMeeting ID: 753 045 8840\nPasscode: r2f76K\n\nOD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/happy-hour-meeting-2/"
     },
     {
@@ -3647,7 +3647,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD, HF",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/after-hours-group-2/"
     },
     {
@@ -3699,7 +3699,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "C, S, D",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/days-end-group/"
     },
     {
@@ -4254,7 +4254,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD, B",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/home-of-the-brave/"
     },
     {
@@ -4491,7 +4491,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "L,CD\nH/F\nchildcare not provided",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/women-seeking-the-truth-group/"
     },
     {
@@ -4671,7 +4671,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "M, O, 12n12\nEnter through back door of Serenity Room.\nBack Parking Lot",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/uncut-gems/"
     },
     {
@@ -5329,7 +5329,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "CD, M",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/monday-night-mens-group/"
     },
     {
@@ -5380,7 +5380,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "O,D",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/young-people-living-sober/"
     },
     {
@@ -5632,7 +5632,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "C, BB, 12N12, D, Eng\nMember’s Lounge",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/as-its-written/"
     },
     {
@@ -5804,7 +5804,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "ID: 674 266 406\nPassword: 816009",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/gmg-zoom-3/"
     },
     {
@@ -5829,7 +5829,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "OD",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/good-morning-group/"
     },
     {
@@ -5953,7 +5953,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "Closed Meeting",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/primary-purpose-gardens-2/"
     },
     {
@@ -6052,7 +6052,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/look-to-this-day/"
     },
     {
@@ -6234,7 +6234,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "O, W, D",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/womens-day-at-a-time/"
     },
     {
@@ -6308,7 +6308,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OS, SS, T",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/12-12-12/"
     },
     {
@@ -6358,7 +6358,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "OD",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/lunch-bunch-group-3/"
     },
     {
@@ -6599,7 +6599,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "B, OD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/330-courtyard-beginners-meeting-3/"
     },
     {
@@ -6621,7 +6621,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "Live and Online\nMeeting ID: 753 045 8840\nPasscode: r2f76K\n\nOD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/happy-hour-meeting-3/"
     },
     {
@@ -6670,7 +6670,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD, HF",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/after-hours-group-3/"
     },
     {
@@ -6747,7 +6747,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "O, S, D",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/days-end-group-2/"
     },
     {
@@ -7211,7 +7211,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "O, D\nAsk it Basket",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/look-the-world-in-the-eye/"
     },
     {
@@ -7286,7 +7286,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "M, CD\nOutside",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/tuesday-night-big-book-men/"
     },
     {
@@ -7340,7 +7340,7 @@
       "lat": 26.136508,
       "lng": -80.2292781,
       "region": "Plantation",
-      "notes": "Suite 210 — ***WILL NOT BE MEETING IN DECEMBER, RESUMES JANUARY 12, 2027***",
+      "notes": "Suite 210",
       "source": "https://na.org/meetingsearch/"
     },
     {
@@ -7437,7 +7437,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD, HF",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/it-works-for-us-women/"
     },
     {
@@ -7975,7 +7975,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "OD, SS",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/central-group-2/"
     },
     {
@@ -8502,7 +8502,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "O, D",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/rule-62-group/"
     },
     {
@@ -8958,7 +8958,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "ID: 674 266 406\nPassword: 816009",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/gmg-zoom-4/"
     },
     {
@@ -8983,7 +8983,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "OD",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/good-morning-group-4/"
     },
     {
@@ -9107,7 +9107,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "Closed Meeting",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/primary-purpose-gardens-3/"
     },
     {
@@ -9228,7 +9228,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/thought-for-the-day/"
     },
     {
@@ -9360,7 +9360,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "W, OD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/weve-found-the-way-women-3/"
     },
     {
@@ -9411,7 +9411,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "OD, Beg",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/lunch-bunch-group-4/"
     },
     {
@@ -9483,7 +9483,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD, HF",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/noon-hour-group/"
     },
     {
@@ -9695,7 +9695,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "B, OD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/330-courtyard-beginners-meeting-4/"
     },
     {
@@ -9717,7 +9717,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "Live and Online\nMeeting ID: 753 045 8840\nPasscode: r2f76K\n\nOD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/happy-hour-meeting-4/"
     },
     {
@@ -9766,7 +9766,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD, B, HF",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/after-hours-group-4/"
     },
     {
@@ -9818,7 +9818,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "C, BB",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/days-end-group-5/"
     },
     {
@@ -9843,7 +9843,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "O, W, 12X12\nIn the Serenity Room",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/ladies-choice/"
     },
     {
@@ -10327,7 +10327,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "M, OD\nMeeting Held Outdoors",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/1369-knuckleheads/"
     },
     {
@@ -10408,7 +10408,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD, BB, W",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/step-sisters-small-room/"
     },
     {
@@ -10539,7 +10539,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "M, CD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/step-sisters-group/"
     },
     {
@@ -11403,7 +11403,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "O, S, D",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/wednesday-night-beginners/"
     },
     {
@@ -11454,7 +11454,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "O, D",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/oasis-830/"
     },
     {
@@ -11788,7 +11788,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "C, BB, 12N12, D, Eng\nMember’s Lounge",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/as-its-written-2/"
     },
     {
@@ -11961,7 +11961,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "ID: 674 266 406\nPassword: 816009",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/gmg-zoom-5/"
     },
     {
@@ -11986,7 +11986,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "OD",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/good-morning-group-3/"
     },
     {
@@ -12085,7 +12085,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "Closed Meeting",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/primary-purpose-gardens-4/"
     },
     {
@@ -12184,7 +12184,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/connecting-with-god/"
     },
     {
@@ -12360,7 +12360,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "W, BB",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/weve-found-the-way-women-4/"
     },
     {
@@ -12486,7 +12486,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "OSS",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/lunch-bunch-group-5/"
     },
     {
@@ -12558,7 +12558,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD, HF",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/noon-hour-group-2/"
     },
     {
@@ -12772,7 +12772,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "B, OD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/330-courtyard-beginners-meeting-5/"
     },
     {
@@ -12794,7 +12794,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "Live and Online\nMeeting ID: 753 045 8840\nPasscode: r2f76K\n\nOD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/happy-hour-meeting-5/"
     },
     {
@@ -12843,7 +12843,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD, HF",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/after-hours-group-5/"
     },
     {
@@ -12893,7 +12893,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "C, SS",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/days-end-group-3/"
     },
     {
@@ -13225,7 +13225,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "BB, O, D\nThis is a hybrid meeting\nOn line meeting ID: 850 7740 3319\nOn line meeting password: 809275",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/as-its-laid-out/"
     },
     {
@@ -13426,7 +13426,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "O, D\nMeeting focus will be on steps 4 thru 12, 2 steps a week and 3 steps (10-12) on fourth week.\nSnacks provided!",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/four-2-twelve-group/"
     },
     {
@@ -13763,7 +13763,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "O, S, D",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/central-group-3/"
     },
     {
@@ -14301,7 +14301,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "BB, O",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/carry-this-message/"
     },
     {
@@ -14726,7 +14726,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "ID: 674 266 406\nPassword: 816009",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/gmg-zoom-6/"
     },
     {
@@ -14751,7 +14751,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "OD",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/good-morning-group-6/"
     },
     {
@@ -14874,7 +14874,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "Closed Meeting",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/primary-purpose-gardens-5/"
     },
     {
@@ -14994,7 +14994,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "CD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/tell-it-like-it-is-group-men-2/"
     },
     {
@@ -15151,7 +15151,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "W, B, OD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/weve-found-the-way-women-5/"
     },
     {
@@ -15275,7 +15275,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "OD",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/lunch-bunch-group-6/"
     },
     {
@@ -15347,7 +15347,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/traditional-big-book-meeting/"
     },
     {
@@ -15560,7 +15560,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "B, OD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/330-courtyard-beginners-meeting-6/"
     },
     {
@@ -15585,7 +15585,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "Live and Online\nMeeting ID: 753 045 8840\nPasscode: r2f76K\n\nOD, B",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/happy-hour-meeting-6/"
     },
     {
@@ -15634,7 +15634,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD, HF",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/after-hours-group-6/"
     },
     {
@@ -15659,7 +15659,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "O, Beginner",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/days-end-group-4/"
     },
     {
@@ -16243,7 +16243,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/road-to-freedom-beginners/"
     },
     {
@@ -16606,7 +16606,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "CD, HP",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/central-group-4/"
     },
     {
@@ -17172,7 +17172,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "O, D.",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/oasis-830-3/"
     },
     {
@@ -17501,7 +17501,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "ID: 674 266 406\nPassword: 816009",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/gmg-zoom-7/"
     },
     {
@@ -17526,7 +17526,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "OD",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/good-morning-group-7/"
     },
     {
@@ -17647,7 +17647,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "Closed Meeting",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/primary-purpose-gardens-6/"
     },
     {
@@ -17868,7 +17868,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "CD, SS",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/saturday-mens-meeting/"
     },
     {
@@ -18096,6 +18096,30 @@
       "region": "North Palm Beach",
       "notes": null,
       "source": "https://na.org/meetingsearch/"
+    },
+    {
+      "id": "aa-surviving-to-serenity-d6-1000",
+      "fellowship": "AA",
+      "name": "Surviving to Serenity",
+      "day": 6,
+      "time": "10:00",
+      "endTime": "11:00",
+      "types": [
+        "Closed"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Triangle Club",
+      "address": "1369 Old Okeechobee Rd",
+      "city": null,
+      "state": "FL",
+      "zip": null,
+      "lat": 26.6996727,
+      "lng": -80.0700373,
+      "region": "West Palm Beach",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
+      "source": "https://aapalmbeachcounty.org/meetings/surviving-to-serenity/"
     },
     {
       "id": "aa-if-theres-life-theres-hope-d6-1000",
@@ -18395,7 +18419,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "OS",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/lunch-bunch-group-7/"
     },
     {
@@ -18421,7 +18445,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "B, OD\nOn Porch",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/noon-hour-group-porch/"
     },
     {
@@ -18443,7 +18467,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OS, B, ODB",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/noon-hour-group-3/"
     },
     {
@@ -18548,7 +18572,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "B, OD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/330-courtyard-beginners-meeting-7/"
     },
     {
@@ -18573,7 +18597,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "Live and Online\nMeeting ID: 753 045 8840\nPasscode: r2f76K\n\nOD",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/happy-hour-meeting-7/"
     },
     {
@@ -18595,7 +18619,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD, HF",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/after-hours-group-7/"
     },
     {
@@ -18620,7 +18644,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "O, D\nSerenity Room",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/all4114all/"
     },
     {
@@ -18934,7 +18958,7 @@
       "lat": 26.6996727,
       "lng": -80.0700373,
       "region": "West Palm Beach",
-      "notes": "LGBTQ\nO, D\nIn the Members Lounge",
+      "notes": "Located in the Member's Lounge at the Triangle Club",
       "source": "https://aapalmbeachcounty.org/meetings/lets-get-better-together-2/"
     },
     {
@@ -18958,7 +18982,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "Speakers have 5 years or more of continuous sobriety and then we open up for discussion",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/5-change/"
     },
     {
@@ -19056,7 +19080,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "OD, BB",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/saturday-night-big-book/"
     },
     {
@@ -19536,7 +19560,7 @@
       "lat": 26.8351577,
       "lng": -80.0730593,
       "region": "Palm Beach Gardens",
-      "notes": "O, N",
+      "notes": "Located in the small room at Club Oasis.",
       "source": "https://aapalmbeachcounty.org/meetings/oasis-beginners/"
     },
     {

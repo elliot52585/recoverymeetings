@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "denver",
-    "generated": "2026-12-08T19:39:25.217Z",
+    "generated": "2026-12-09T22:37:05.318Z",
     "seed": false,
     "counts": {
       "AA": 1112,
@@ -21497,7 +21497,7 @@
       "lat": 40.0488457,
       "lng": -105.0477519,
       "region": "Erie",
-      "notes": null,
+      "notes": "This meeting is moving to Tuesdays beginning in January",
       "source": "https://na.org/meetingsearch/"
     },
     {
