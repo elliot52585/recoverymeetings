@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "denver",
-    "generated": "2026-12-09T22:37:05.318Z",
+    "generated": "2026-12-11T00:26:50.517Z",
     "seed": false,
     "counts": {
       "AA": 1112,
@@ -11825,7 +11825,7 @@
       "time": "18:30",
       "endTime": "19:30",
       "types": [
-        "Closed"
+        "Open"
       ],
       "online": false,
       "hybrid": false,

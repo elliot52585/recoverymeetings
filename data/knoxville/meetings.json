@@ -1,11 +1,11 @@
 {
   "meta": {
     "city": "knoxville",
-    "generated": "2026-12-09T22:36:33.357Z",
+    "generated": "2026-12-11T00:26:16.204Z",
     "seed": false,
     "counts": {
       "AA": 343,
-      "NA": 94,
+      "NA": 95,
       "RD": 5
     },
     "sources": {
@@ -16,7 +16,7 @@
       },
       "NA": {
         "ok": true,
-        "count": 95,
+        "count": 96,
         "source": "https://aggregator.bmltenabled.org/main_server/client_interface/json/?switcher=GetSearchResults&lat_val=35.9606&long_val=-83.9207&geo_width=45&data_field_key=id_bigint,meeting_name,weekday_tinyint,start_time,duration_time,location_text,location_street,location_municipality,location_province,location_postal_code_1,location_info,latitude,longitude,formats,comments,virtual_meeting_link,venue_type"
       },
       "RD": {
@@ -2390,6 +2390,34 @@
       "region": "Knox County",
       "notes": "Starts April 1, 2025",
       "source": "https://www.etiaa.org/meetings/turn-the-page-monday/"
+    },
+    {
+      "id": "na-little-river-group-233253",
+      "fellowship": "NA",
+      "name": "Little River Group",
+      "day": 1,
+      "time": "18:30",
+      "endTime": "19:30",
+      "types": [
+        "Closed",
+        "Discussion",
+        "BK",
+        "LT",
+        "LC"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "AROCK",
+      "address": "3722 Old Knoxville Highway",
+      "city": "Rockford",
+      "state": "TN",
+      "zip": "37853",
+      "lat": 35.8279069,
+      "lng": -83.9406195,
+      "region": "Rockford",
+      "notes": "Any addict is welcome to this meeting. Living Clean is a mature book study about life after beginning recovery. We do have some books to share at the meeting.",
+      "source": "https://na.org/meetingsearch/"
     },
     {
       "id": "na-no-name-108529",
@@ -4935,7 +4963,7 @@
       "source": "https://www.etiaa.org/meetings/kodak-2/"
     },
     {
-      "id": "na-little-river-group-13944",
+      "id": "na-little-river-group-155225",
       "fellowship": "NA",
       "name": "Little River Group",
       "day": 2,
@@ -4944,7 +4972,7 @@
       "types": [
         "Closed",
         "Discussion",
-        "Men",
+        "Women",
         "Non-smoking",
         "Children welcome",
         "H"

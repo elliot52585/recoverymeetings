@@ -1,10 +1,10 @@
 {
   "meta": {
     "city": "fort-lauderdale",
-    "generated": "2026-12-09T22:39:09.739Z",
+    "generated": "2026-12-11T00:28:54.034Z",
     "seed": false,
     "counts": {
-      "NA": 466,
+      "NA": 467,
       "RD": 6
     },
     "sources": {
@@ -14,7 +14,7 @@
       },
       "NA": {
         "ok": true,
-        "count": 473,
+        "count": 474,
         "source": "https://aggregator.bmltenabled.org/main_server/client_interface/json/?switcher=GetSearchResults&lat_val=26.1224&long_val=-80.1373&geo_width=45&data_field_key=id_bigint,meeting_name,weekday_tinyint,start_time,duration_time,location_text,location_street,location_municipality,location_province,location_postal_code_1,location_info,latitude,longitude,formats,comments,virtual_meeting_link,venue_type"
       },
       "RD": {
@@ -2377,6 +2377,32 @@
       "lat": 25.7026769,
       "lng": -80.3090874,
       "region": "South Miami",
+      "notes": null,
+      "source": "https://na.org/meetingsearch/"
+    },
+    {
+      "id": "na-men-on-monday-233215",
+      "fellowship": "NA",
+      "name": "Men on Monday",
+      "day": 1,
+      "time": "18:30",
+      "endTime": "19:30",
+      "types": [
+        "Discussion",
+        "Men",
+        "LIT"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "The Meeting Place Inc.",
+      "address": "1897 Palm Beach Lakes Blvd. Suite 121",
+      "city": "West Palm Beach",
+      "state": "FL",
+      "zip": "33409",
+      "lat": 26.7176736,
+      "lng": -80.0908984,
+      "region": "West Palm Beach",
       "notes": null,
       "source": "https://na.org/meetingsearch/"
     },

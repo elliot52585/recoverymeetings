@@ -1,11 +1,11 @@
 {
   "meta": {
     "city": "west-palm-beach",
-    "generated": "2026-12-09T22:39:19.904Z",
+    "generated": "2026-12-11T00:29:01.958Z",
     "seed": false,
     "counts": {
       "AA": 506,
-      "NA": 266,
+      "NA": 267,
       "RD": 5
     },
     "sources": {
@@ -16,7 +16,7 @@
       },
       "NA": {
         "ok": true,
-        "count": 272,
+        "count": 273,
         "source": "https://aggregator.bmltenabled.org/main_server/client_interface/json/?switcher=GetSearchResults&lat_val=26.7153&long_val=-80.0534&geo_width=45&data_field_key=id_bigint,meeting_name,weekday_tinyint,start_time,duration_time,location_text,location_street,location_municipality,location_province,location_postal_code_1,location_info,latitude,longitude,formats,comments,virtual_meeting_link,venue_type"
       },
       "RD": {
@@ -4058,6 +4058,32 @@
       "source": "https://aapalmbeachcounty.org/meetings/here-and-now-group/"
     },
     {
+      "id": "na-men-on-monday-233215",
+      "fellowship": "NA",
+      "name": "Men on Monday",
+      "day": 1,
+      "time": "18:30",
+      "endTime": "19:30",
+      "types": [
+        "Discussion",
+        "Men",
+        "LIT"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "The Meeting Place Inc.",
+      "address": "1897 Palm Beach Lakes Blvd. Suite 121",
+      "city": "West Palm Beach",
+      "state": "FL",
+      "zip": "33409",
+      "lat": 26.7176736,
+      "lng": -80.0908984,
+      "region": "West Palm Beach",
+      "notes": null,
+      "source": "https://na.org/meetingsearch/"
+    },
+    {
       "id": "na-west-jupiter-rec-recovery-177873",
       "fellowship": "NA",
       "name": "West Jupiter Rec-Recovery",
@@ -7119,13 +7145,13 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": "Florida Gardens Baptist Church",
-      "address": "7800 Lake Worth Rd",
+      "venue": "Florida Gardens Clubhouse",
+      "address": "134 Ohio Rd",
       "city": null,
       "state": "FL",
       "zip": null,
-      "lat": 26.61688,
-      "lng": -80.1702866,
+      "lat": 26.6109958,
+      "lng": -80.165302,
       "region": "Lake Worth",
       "notes": "C, D",
       "source": "https://aapalmbeachcounty.org/meetings/florida-gardens-big-book-discussion/"

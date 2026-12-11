@@ -1,11 +1,11 @@
 {
   "meta": {
     "city": "nashville",
-    "generated": "2026-12-09T22:36:19.772Z",
+    "generated": "2026-12-11T00:26:01.294Z",
     "seed": false,
     "counts": {
       "AA": 871,
-      "NA": 158,
+      "NA": 170,
       "SLAA": 7,
       "GA": 2,
       "HA": 3,
@@ -25,7 +25,7 @@
       },
       "NA": {
         "ok": true,
-        "count": 159,
+        "count": 171,
         "source": "https://aggregator.bmltenabled.org/main_server/client_interface/json/?switcher=GetSearchResults&lat_val=36.1627&long_val=-86.7816&geo_width=55&data_field_key=id_bigint,meeting_name,weekday_tinyint,start_time,duration_time,location_text,location_street,location_municipality,location_province,location_postal_code_1,location_info,latitude,longitude,formats,comments,virtual_meeting_link,venue_type"
       },
       "CA": {
@@ -2675,6 +2675,31 @@
       "lng": -87.038279,
       "region": "Columbia",
       "notes": "Closed meeting 1st Sunday of each month 6pm",
+      "source": "https://nanashville.org/meetings/"
+    },
+    {
+      "id": "na-new-hope-group-233224",
+      "fellowship": "NA",
+      "name": "New Hope Group",
+      "day": 0,
+      "time": "19:00",
+      "endTime": "20:00",
+      "types": [
+        "Discussion",
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "St Peters Episcopal Church",
+      "address": "311 W. 7th St.",
+      "city": "Columbia",
+      "state": "TN",
+      "zip": "38401",
+      "lat": 35.6148165,
+      "lng": -87.0338464,
+      "region": "Columbia",
+      "notes": null,
       "source": "https://nanashville.org/meetings/"
     },
     {
@@ -6446,6 +6471,31 @@
       "source": "https://nanashville.org/meetings/"
     },
     {
+      "id": "na-new-hope-group-233227",
+      "fellowship": "NA",
+      "name": "New Hope Group",
+      "day": 1,
+      "time": "19:00",
+      "endTime": "20:00",
+      "types": [
+        "Discussion",
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "St Peters Episcopal Church",
+      "address": "311 W. 7th St.",
+      "city": "Columbia",
+      "state": "TN",
+      "zip": "38401",
+      "lat": 35.6148165,
+      "lng": -87.0338464,
+      "region": "Columbia",
+      "notes": null,
+      "source": "https://nanashville.org/meetings/"
+    },
+    {
       "id": "aa-083pue11900-d1-1900",
       "fellowship": "AA",
       "name": "Puerto Seguro Reuniones",
@@ -10134,6 +10184,31 @@
       "source": "https://nanashville.org/meetings/"
     },
     {
+      "id": "na-get-honest-hour-233232",
+      "fellowship": "NA",
+      "name": "Get Honest Hour",
+      "day": 2,
+      "time": "19:00",
+      "endTime": "20:00",
+      "types": [
+        "Discussion",
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Grove Hill Church",
+      "address": "5216 Nashville Hwy",
+      "city": "Chapel Hill",
+      "state": "TN",
+      "zip": "37034",
+      "lat": 35.6411102,
+      "lng": -86.6897265,
+      "region": "Chapel Hill",
+      "notes": null,
+      "source": "https://nanashville.org/meetings/"
+    },
+    {
       "id": "aa-091hap21900-d2-1900",
       "fellowship": "AA",
       "name": "Happy Hour Group",
@@ -10184,6 +10259,31 @@
       "lng": -86.7954983,
       "region": "Lewisburg",
       "notes": "Enter at the door on the right side of church — Book Study",
+      "source": "https://nanashville.org/meetings/"
+    },
+    {
+      "id": "na-high-steppers-group-233231",
+      "fellowship": "NA",
+      "name": "High Steppers Group",
+      "day": 2,
+      "time": "19:00",
+      "endTime": "20:00",
+      "types": [
+        "Discussion",
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Greater First Baptist Church",
+      "address": "512 N. 6th Ave.",
+      "city": "Lewisburg",
+      "state": "TN",
+      "zip": "37091",
+      "lat": 35.4492404,
+      "lng": -86.7888887,
+      "region": "Lewisburg",
+      "notes": null,
       "source": "https://nanashville.org/meetings/"
     },
     {
@@ -10259,6 +10359,31 @@
       "lng": -86.269887,
       "region": "Westmoreland",
       "notes": "Speak and Eat Meeting",
+      "source": "https://nanashville.org/meetings/"
+    },
+    {
+      "id": "na-imagine-the-freedom-group-233233",
+      "fellowship": "NA",
+      "name": "Imagine The Freedom Group",
+      "day": 2,
+      "time": "19:00",
+      "endTime": "20:00",
+      "types": [
+        "Discussion",
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Bernard Community Center",
+      "address": "113 Bernard Ave",
+      "city": "Centerville",
+      "state": "TN",
+      "zip": null,
+      "lat": 35.7648993,
+      "lng": -87.452875,
+      "region": "Centerville",
+      "notes": "Meets on the Second and Fourth Thursday of each month!",
       "source": "https://nanashville.org/meetings/"
     },
     {
@@ -10378,6 +10503,31 @@
       "zip": "38401",
       "lat": 35.6152465,
       "lng": -87.038279,
+      "region": "Columbia",
+      "notes": null,
+      "source": "https://nanashville.org/meetings/"
+    },
+    {
+      "id": "na-new-hope-group-233230",
+      "fellowship": "NA",
+      "name": "New Hope Group",
+      "day": 2,
+      "time": "19:00",
+      "endTime": "20:00",
+      "types": [
+        "Discussion",
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "St Peters Episcopal Church",
+      "address": "311 W. 7th St.",
+      "city": "Columbia",
+      "state": "TN",
+      "zip": "38401",
+      "lat": 35.6148165,
+      "lng": -87.0338464,
       "region": "Columbia",
       "notes": null,
       "source": "https://nanashville.org/meetings/"
@@ -14321,6 +14471,31 @@
       "source": "https://nanashville.org/meetings/"
     },
     {
+      "id": "na-new-hope-group-233235",
+      "fellowship": "NA",
+      "name": "New Hope Group",
+      "day": 3,
+      "time": "19:00",
+      "endTime": "20:00",
+      "types": [
+        "Discussion",
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "St Peters Episcopal Church",
+      "address": "311 W. 7th St.",
+      "city": "Columbia",
+      "state": "TN",
+      "zip": "38401",
+      "lat": 35.6148165,
+      "lng": -87.0338464,
+      "region": "Columbia",
+      "notes": null,
+      "source": "https://nanashville.org/meetings/"
+    },
+    {
       "id": "aa-pulaski-group-3-d3-1900",
       "fellowship": "AA",
       "name": "Pulaski Group",
@@ -18105,6 +18280,31 @@
       "source": "https://nanashville.org/meetings/"
     },
     {
+      "id": "na-imagine-the-freedom-group-233218",
+      "fellowship": "NA",
+      "name": "Imagine The Freedom Group",
+      "day": 4,
+      "time": "19:00",
+      "endTime": "20:00",
+      "types": [
+        "Discussion",
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Bernard Community Center",
+      "address": "113 Bernard Ave",
+      "city": "Centerville",
+      "state": "TN",
+      "zip": null,
+      "lat": 35.7648993,
+      "lng": -87.452875,
+      "region": "Centerville",
+      "notes": "Meets on the Second and Fourth Thursday of each month!",
+      "source": "https://nanashville.org/meetings/"
+    },
+    {
       "id": "na-it-just-gets-better-159812",
       "fellowship": "NA",
       "name": "It Just Gets Better",
@@ -18294,6 +18494,31 @@
       "zip": "38401",
       "lat": 35.6152582,
       "lng": -87.0383892,
+      "region": "Columbia",
+      "notes": null,
+      "source": "https://nanashville.org/meetings/"
+    },
+    {
+      "id": "na-new-hope-group-233240",
+      "fellowship": "NA",
+      "name": "New Hope Group",
+      "day": 4,
+      "time": "19:00",
+      "endTime": "20:00",
+      "types": [
+        "Discussion",
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "St Peters Episcopal Church",
+      "address": "311 W. 7th St.",
+      "city": "Columbia",
+      "state": "TN",
+      "zip": "38401",
+      "lat": 35.6148165,
+      "lng": -87.0338464,
       "region": "Columbia",
       "notes": null,
       "source": "https://nanashville.org/meetings/"
@@ -21933,6 +22158,31 @@
       "lat": 36.525815,
       "lng": -87.3533517,
       "region": "Clarksville",
+      "notes": null,
+      "source": "https://nanashville.org/meetings/"
+    },
+    {
+      "id": "na-new-hope-group-233244",
+      "fellowship": "NA",
+      "name": "New Hope Group",
+      "day": 5,
+      "time": "19:00",
+      "endTime": "20:00",
+      "types": [
+        "Discussion",
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "St Peters Episcopal Church",
+      "address": "311 W. 7th St.",
+      "city": "Columbia",
+      "state": "TN",
+      "zip": "38401",
+      "lat": 35.6148165,
+      "lng": -87.0338464,
+      "region": "Columbia",
       "notes": null,
       "source": "https://nanashville.org/meetings/"
     },
@@ -25764,6 +26014,31 @@
       "source": "https://nanashville.org/meetings/"
     },
     {
+      "id": "na-high-steppers-group-233249",
+      "fellowship": "NA",
+      "name": "High Steppers Group",
+      "day": 6,
+      "time": "19:00",
+      "endTime": "20:00",
+      "types": [
+        "Discussion",
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Greater First Baptist Church",
+      "address": "512 N. 6th Ave.",
+      "city": "Lewisburg",
+      "state": "TN",
+      "zip": "37091",
+      "lat": 35.4492404,
+      "lng": -86.7888887,
+      "region": "Lewisburg",
+      "notes": null,
+      "source": "https://nanashville.org/meetings/"
+    },
+    {
       "id": "aa-hillwood-family-meeting-d6-1900",
       "fellowship": "AA",
       "name": "Hillwood Family Meeting",
@@ -25806,6 +26081,31 @@
       "zip": "38401",
       "lat": 35.6152582,
       "lng": -87.0383892,
+      "region": "Columbia",
+      "notes": null,
+      "source": "https://nanashville.org/meetings/"
+    },
+    {
+      "id": "na-new-hope-group-233248",
+      "fellowship": "NA",
+      "name": "New Hope Group",
+      "day": 6,
+      "time": "19:00",
+      "endTime": "20:00",
+      "types": [
+        "Discussion",
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "St Peters Episcopal Church",
+      "address": "311 W. 7th St.",
+      "city": "Columbia",
+      "state": "TN",
+      "zip": "38401",
+      "lat": 35.6148165,
+      "lng": -87.0338464,
       "region": "Columbia",
       "notes": null,
       "source": "https://nanashville.org/meetings/"

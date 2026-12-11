@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "orlando",
-    "generated": "2026-12-09T22:38:11.092Z",
+    "generated": "2026-12-11T00:27:53.737Z",
     "seed": false,
     "counts": {
       "NA": 176,
@@ -2546,6 +2546,30 @@
       "source": "https://na.org/meetingsearch/"
     },
     {
+      "id": "na-atmosphere-of-recovery-172676",
+      "fellowship": "NA",
+      "name": "Atmosphere of Recovery",
+      "day": 3,
+      "time": "19:30",
+      "endTime": "20:30",
+      "types": [
+        "ME"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": null,
+      "address": "359 West New York Avenue",
+      "city": "Deland",
+      "state": "FL",
+      "zip": "32720",
+      "lat": 29.0288629,
+      "lng": -81.3097554,
+      "region": "Deland",
+      "notes": "Back building",
+      "source": "https://na.org/meetingsearch/"
+    },
+    {
       "id": "na-changing-tides-154230",
       "fellowship": "NA",
       "name": "Changing Tides",
@@ -2677,30 +2701,6 @@
       "lng": -81.4208157,
       "region": "Orlando",
       "notes": null,
-      "source": "https://na.org/meetingsearch/"
-    },
-    {
-      "id": "na-atmosphere-of-recovery-172676",
-      "fellowship": "NA",
-      "name": "Atmosphere of Recovery",
-      "day": 3,
-      "time": "20:00",
-      "endTime": "21:00",
-      "types": [
-        "ME"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": null,
-      "address": "359 West New York Avenue",
-      "city": "Deland",
-      "state": "FL",
-      "zip": "32720",
-      "lat": 29.0288629,
-      "lng": -81.3097554,
-      "region": "Deland",
-      "notes": "Back building",
       "source": "https://na.org/meetingsearch/"
     },
     {
