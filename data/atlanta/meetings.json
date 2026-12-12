@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "atlanta",
-    "generated": "2026-12-12T00:39:51.531Z",
+    "generated": "2026-12-12T23:14:58.201Z",
     "seed": false,
     "counts": {
       "AA": 1378,
@@ -35380,7 +35380,8 @@
       "time": "19:00",
       "endTime": "20:00",
       "types": [
-        "LIT"
+        "Discussion",
+        "Open"
       ],
       "online": false,
       "hybrid": false,
@@ -42335,8 +42336,7 @@
       "time": "19:00",
       "endTime": "20:00",
       "types": [
-        "Discussion",
-        "Open"
+        "LIT"
       ],
       "online": false,
       "hybrid": false,
