@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "fort-lauderdale",
-    "generated": "2026-12-11T00:28:54.034Z",
+    "generated": "2026-12-12T00:42:04.207Z",
     "seed": false,
     "counts": {
       "NA": 467,
@@ -2390,6 +2390,7 @@
       "types": [
         "Discussion",
         "Men",
+        "Open",
         "LIT"
       ],
       "online": false,
