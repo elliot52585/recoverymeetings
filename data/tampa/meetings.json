@@ -1,10 +1,10 @@
 {
   "meta": {
     "city": "tampa",
-    "generated": "2026-12-13T23:00:25.561Z",
+    "generated": "2026-12-15T03:55:44.591Z",
     "seed": false,
     "counts": {
-      "NA": 336,
+      "NA": 337,
       "RD": 7
     },
     "sources": {
@@ -14,7 +14,7 @@
       },
       "NA": {
         "ok": true,
-        "count": 344,
+        "count": 345,
         "source": "https://aggregator.bmltenabled.org/main_server/client_interface/json/?switcher=GetSearchResults&lat_val=27.9506&long_val=-82.4572&geo_width=45&data_field_key=id_bigint,meeting_name,weekday_tinyint,start_time,duration_time,location_text,location_street,location_municipality,location_province,location_postal_code_1,location_info,latitude,longitude,formats,comments,virtual_meeting_link,venue_type"
       },
       "RD": {
@@ -868,6 +868,31 @@
       "lng": -82.5947718,
       "region": "Bradenton",
       "notes": null,
+      "source": "https://na.org/meetingsearch/"
+    },
+    {
+      "id": "na-basic-steps-traditions-228990",
+      "fellowship": "NA",
+      "name": "Basic Steps & Traditions",
+      "day": 0,
+      "time": "18:30",
+      "endTime": "20:00",
+      "types": [
+        "Closed",
+        "LIT"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Holiday Community Church",
+      "address": "5144 Sunray Drive",
+      "city": "Holiday",
+      "state": "FL",
+      "zip": "34690",
+      "lat": 28.1956862,
+      "lng": -82.7276031,
+      "region": "Holiday",
+      "notes": "Parking in rear",
       "source": "https://na.org/meetingsearch/"
     },
     {
@@ -2072,7 +2097,7 @@
         "Open",
         "Wheelchair accessible",
         "Non-smoking",
-        "S"
+        "SD"
       ],
       "online": false,
       "hybrid": false,
@@ -2567,8 +2592,10 @@
         "Discussion",
         "Open",
         "Wheelchair accessible",
+        "LIT",
         "Non-smoking",
-        "S"
+        "S",
+        "LC"
       ],
       "online": false,
       "hybrid": false,
@@ -4426,6 +4453,34 @@
       "lat": 28.0564611,
       "lng": -82.4516225,
       "region": "Tampa",
+      "notes": null,
+      "source": "https://na.org/meetingsearch/"
+    },
+    {
+      "id": "na-g-t-f-u-233291",
+      "fellowship": "NA",
+      "name": "G.T.F.U.",
+      "day": 3,
+      "time": "18:00",
+      "endTime": "19:00",
+      "types": [
+        "Open",
+        "STP",
+        "LIT",
+        "It Works study",
+        "RF"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": null,
+      "address": "11840 US-19",
+      "city": "Port Richey",
+      "state": "FL",
+      "zip": "34668",
+      "lat": 28.3297239,
+      "lng": -82.6981377,
+      "region": "Port Richey",
       "notes": null,
       "source": "https://na.org/meetingsearch/"
     },
@@ -8268,31 +8323,6 @@
       "source": "https://na.org/meetingsearch/"
     },
     {
-      "id": "na-basic-steps-traditions-228990",
-      "fellowship": "NA",
-      "name": "Basic Steps & Traditions",
-      "day": 6,
-      "time": "15:00",
-      "endTime": "16:30",
-      "types": [
-        "Closed",
-        "LIT"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Holiday Community Church",
-      "address": "5144 Sunray Drive",
-      "city": "Holiday",
-      "state": "FL",
-      "zip": "34690",
-      "lat": 28.1956862,
-      "lng": -82.7276031,
-      "region": "Holiday",
-      "notes": "Parking in rear",
-      "source": "https://na.org/meetingsearch/"
-    },
-    {
       "id": "na-time-to-recover-85449",
       "fellowship": "NA",
       "name": "Time to Recover",
@@ -8536,7 +8566,6 @@
       "endTime": "20:00",
       "types": [
         "Open",
-        "TOP",
         "Wheelchair accessible",
         "Non-smoking",
         "S"
@@ -8965,7 +8994,7 @@
       "lat": 28.3357602,
       "lng": -82.6961185,
       "region": "Hudson",
-      "notes": "1st Wk-Step Study (NA Basic Text) 2nd Wk-Tradition Study 3rd Wk-Speaker 4/5 Wk-Open Discussion",
+      "notes": "1st Wk-Step Study (NA Basic Text) 2nd Wk-Tradition Study 3rd Wk-Speaker 4/5 Wk-Open Discussion — Meets in Inclement weather",
       "source": "https://na.org/meetingsearch/"
     }
   ]

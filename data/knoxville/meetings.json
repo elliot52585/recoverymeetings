@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "knoxville",
-    "generated": "2026-12-13T22:58:26.251Z",
+    "generated": "2026-12-15T03:53:42.427Z",
     "seed": false,
     "counts": {
       "AA": 343,
@@ -763,6 +763,31 @@
       "source": "https://www.etiaa.org/meetings/unity-sunday/"
     },
     {
+      "id": "aa-bristol-group-on-line-d0-1800",
+      "fellowship": "AA",
+      "name": "Bristol Group (online)",
+      "day": 0,
+      "time": "18:00",
+      "endTime": "19:00",
+      "types": [
+        "Literature",
+        "Open"
+      ],
+      "online": true,
+      "hybrid": false,
+      "conferenceUrl": "https://us06web.zoom.us/j/9203281862?pwd=V3R1MW9NQkl4SzdUUTN4SUtTdEptZz09",
+      "venue": "On Line Bristol VA",
+      "address": "Bristol",
+      "city": null,
+      "state": "TN",
+      "zip": null,
+      "lat": 36.595142,
+      "lng": -82.1887368,
+      "region": "Sullivan County",
+      "notes": "Zoom ID: 9203281862 - Password: 123456",
+      "source": "https://www.etiaa.org/meetings/bristol-group-on-line/"
+    },
+    {
       "id": "rd-rd-knox-lotus-light-contemplative-center-3-d0-1800",
       "fellowship": "RD",
       "name": "RD Knox @ Lotus Light Contemplative Center",
@@ -1078,8 +1103,8 @@
       "endTime": "20:00",
       "types": [
         "Big Book",
-        "Discussion",
-        "Closed"
+        "Closed",
+        "Discussion"
       ],
       "online": false,
       "hybrid": false,
@@ -1808,7 +1833,7 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": "First Church Knoxville",
+      "venue": "First Church Knox (First United Methodist Church)",
       "address": "3316 Kingston Pike",
       "city": null,
       "state": "TN",
@@ -6293,7 +6318,7 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": "First Church Knoxville",
+      "venue": "First Church Knox (First United Methodist Church)",
       "address": "3316 Kingston Pike",
       "city": null,
       "state": "TN",
@@ -9332,31 +9357,6 @@
       "source": "https://www.etiaa.org/meetings/blount-county-group/"
     },
     {
-      "id": "aa-bristol-group-on-line-d5-1900",
-      "fellowship": "AA",
-      "name": "Bristol Group (on line)",
-      "day": 5,
-      "time": "19:00",
-      "endTime": "20:00",
-      "types": [
-        "Literature",
-        "Open"
-      ],
-      "online": true,
-      "hybrid": false,
-      "conferenceUrl": "https://us02web.zoom.us/j/9203281862",
-      "venue": "On Line Bristol VA",
-      "address": "Bristol",
-      "city": null,
-      "state": "TN",
-      "zip": null,
-      "lat": 36.595142,
-      "lng": -82.1887368,
-      "region": "Sullivan County",
-      "notes": "Zoom ID: 9203281862 - Password: 123456",
-      "source": "https://www.etiaa.org/meetings/bristol-group-on-line/"
-    },
-    {
       "id": "aa-conscience-contact-fireside-d5-1900",
       "fellowship": "AA",
       "name": "Conscious Contact Fireside",
@@ -9461,7 +9461,7 @@
     {
       "id": "aa-get-in-the-car-d5-1900",
       "fellowship": "AA",
-      "name": "Get in the Car (2nd Friday only)",
+      "name": "Get in the Car (2nd Friday only) - NOT MEETING Fri Dec 18",
       "day": 5,
       "time": "19:00",
       "endTime": "20:00",
@@ -10003,32 +10003,6 @@
       "source": "https://na.org/meetingsearch/"
     },
     {
-      "id": "aa-group-primary-purpose-d5-2000",
-      "fellowship": "AA",
-      "name": "Group Primary Purpose",
-      "day": 5,
-      "time": "20:00",
-      "endTime": "21:00",
-      "types": [
-        "Closed",
-        "Literature",
-        "Wheelchair accessible"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Erin Presbyterian",
-      "address": "200 Lockett Rd",
-      "city": null,
-      "state": "TN",
-      "zip": null,
-      "lat": 35.9312686,
-      "lng": -84.0147526,
-      "region": "Knox County",
-      "notes": "Masks required by the church",
-      "source": "https://www.etiaa.org/meetings/group-primary-purpose/"
-    },
-    {
       "id": "aa-grupo-mi-nuevo-camino-friday-d5-2000",
       "fellowship": "AA",
       "name": "Grupo Mi Nuevo Camino",
@@ -10132,6 +10106,32 @@
       "region": "Knox County",
       "notes": "BR: 16",
       "source": "https://www.etiaa.org/meetings/nueva-esperanza-2/"
+    },
+    {
+      "id": "aa-group-primary-purpose-d5-2000",
+      "fellowship": "AA",
+      "name": "Primary Purpose Group",
+      "day": 5,
+      "time": "20:00",
+      "endTime": "21:00",
+      "types": [
+        "Closed",
+        "Literature",
+        "Wheelchair accessible"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Erin Presbyterian",
+      "address": "200 Lockett Rd",
+      "city": null,
+      "state": "TN",
+      "zip": null,
+      "lat": 35.9312686,
+      "lng": -84.0147526,
+      "region": "Knox County",
+      "notes": "Masks required by the church",
+      "source": "https://www.etiaa.org/meetings/group-primary-purpose/"
     },
     {
       "id": "aa-prime-time-6-d5-2000",

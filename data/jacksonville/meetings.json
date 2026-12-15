@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "jacksonville",
-    "generated": "2026-12-13T23:00:32.796Z",
+    "generated": "2026-12-15T03:55:51.923Z",
     "seed": false,
     "counts": {
       "AA": 698,
@@ -18552,14 +18552,14 @@
       "hybrid": false,
       "conferenceUrl": null,
       "venue": null,
-      "address": "1240 McDuff Ave S",
+      "address": "4172 Shirley Ave",
       "city": "Jacksonville",
       "state": "FL",
-      "zip": "32205",
-      "lat": 30.3066872,
-      "lng": -81.7026014,
+      "zip": "32210",
+      "lat": 30.2838416,
+      "lng": -81.7124114,
       "region": "Jacksonville",
-      "notes": null,
+      "notes": "Temporary relocation for 12/19/26 only",
       "source": "https://na.org/meetingsearch/"
     },
     {
