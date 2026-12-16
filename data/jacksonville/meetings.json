@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "jacksonville",
-    "generated": "2026-12-15T03:55:51.923Z",
+    "generated": "2026-12-16T03:03:49.353Z",
     "seed": false,
     "counts": {
       "AA": 698,
@@ -5023,36 +5023,6 @@
       "source": "https://neflaa.org/meetings/living-in-the-light-2/"
     },
     {
-      "id": "aa-opaypg-d1-1930",
-      "fellowship": "AA",
-      "name": "Opa!~YPG",
-      "day": 1,
-      "time": "19:30",
-      "endTime": "20:30",
-      "types": [
-        "Candlelight",
-        "Discussion",
-        "Literature",
-        "Meditation",
-        "Open",
-        "Speaker",
-        "Young people"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "322 Penman Rd, Jacksonville Beach 32250",
-      "address": "322 Penman Rd",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.2905897,
-      "lng": -81.4062654,
-      "region": "Jacksonville Beach",
-      "notes": "Meets in the small room",
-      "source": "https://neflaa.org/meetings/opaypg/"
-    },
-    {
       "id": "aa-riverside-group-d1-1930",
       "fellowship": "AA",
       "name": "Riverside Group",
@@ -5303,6 +5273,36 @@
       "region": "Green Cove Springs",
       "notes": null,
       "source": "https://neflaa.org/meetings/green-cove-springs-group-3/"
+    },
+    {
+      "id": "aa-opaypg-d1-2000",
+      "fellowship": "AA",
+      "name": "Opa!~YPG",
+      "day": 1,
+      "time": "20:00",
+      "endTime": "21:00",
+      "types": [
+        "Candlelight",
+        "Discussion",
+        "Literature",
+        "Meditation",
+        "Open",
+        "Speaker",
+        "Young people"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "322 Penman Rd, Jacksonville Beach 32250",
+      "address": "322 Penman Rd",
+      "city": null,
+      "state": "FL",
+      "zip": null,
+      "lat": 30.2905897,
+      "lng": -81.4062654,
+      "region": "Jacksonville Beach",
+      "notes": "Meets in the small room",
+      "source": "https://neflaa.org/meetings/opaypg/"
     },
     {
       "id": "aa-oyster-creek-group-1-d1-2000",
