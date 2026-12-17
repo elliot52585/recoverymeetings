@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "jacksonville",
-    "generated": "2026-12-16T18:11:55.683Z",
+    "generated": "2026-12-17T14:32:04.718Z",
     "seed": false,
     "counts": {
       "AA": 698,
@@ -5072,32 +5072,6 @@
       "source": "https://neflaa.org/meetings/slow-down/"
     },
     {
-      "id": "aa-servir-es-vivir-d1-2000",
-      "fellowship": "AA",
-      "name": "5645 Beach Blvd, Jacksonville, FL 32207, USA",
-      "day": 1,
-      "time": "20:00",
-      "endTime": "21:00",
-      "types": [
-        "Discussion",
-        "Open",
-        "Spanish"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": null,
-      "address": "5645 Beach Blvd",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.2950849,
-      "lng": -81.6059767,
-      "region": "Jacksonville",
-      "notes": null,
-      "source": "https://neflaa.org/meetings/servir-es-vivir/"
-    },
-    {
       "id": "aa-arlington-group-5-d1-2000",
       "fellowship": "AA",
       "name": "Arlington Group",
@@ -5328,6 +5302,32 @@
       "region": "St. Augustine",
       "notes": null,
       "source": "https://neflaa.org/meetings/oyster-creek-group-1/"
+    },
+    {
+      "id": "aa-servir-es-vivir-d1-2000",
+      "fellowship": "AA",
+      "name": "Sevir es vivir 4th & 5th Pasos",
+      "day": 1,
+      "time": "20:00",
+      "endTime": "21:00",
+      "types": [
+        "Discussion",
+        "Open",
+        "Spanish"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": null,
+      "address": "5645 Beach Blvd",
+      "city": null,
+      "state": "FL",
+      "zip": null,
+      "lat": 30.2950849,
+      "lng": -81.6059767,
+      "region": "Jacksonville",
+      "notes": null,
+      "source": "https://neflaa.org/meetings/servir-es-vivir/"
     },
     {
       "id": "aa-monday-night-serenity-d1-2030",
@@ -19497,7 +19497,6 @@
       "endTime": null,
       "types": [
         "Discussion",
-        "Men",
         "Open",
         "Spanish"
       ],
@@ -19512,7 +19511,7 @@
       "lat": 30.2950849,
       "lng": -81.6059767,
       "region": "Jacksonville",
-      "notes": "Open Discussion Mens",
+      "notes": "Open Discussion",
       "source": "https://neflaa.org/meetings/servir-es-vivre-4th5th-pasos-3/"
     },
     {

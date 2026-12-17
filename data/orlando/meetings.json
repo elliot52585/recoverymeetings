@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "orlando",
-    "generated": "2026-12-16T18:11:18.515Z",
+    "generated": "2026-12-17T14:31:30.301Z",
     "seed": false,
     "counts": {
       "NA": 176,
@@ -305,14 +305,14 @@
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,
-      "venue": null,
-      "address": "7912 Forest City Rd",
-      "city": "Orlando",
+      "venue": "North Orange Branch of the Orange County Library System",
+      "address": "1211 E Semoran Blvd.",
+      "city": "Apopka",
       "state": "FL",
-      "zip": "32810",
-      "lat": 28.6286338,
-      "lng": -81.4160838,
-      "region": "Orlando",
+      "zip": "32703",
+      "lat": 28.6738251,
+      "lng": -81.4879497,
+      "region": "Apopka",
       "notes": "Monthly on First Sunday of month",
       "source": "https://na.org/meetingsearch/"
     },

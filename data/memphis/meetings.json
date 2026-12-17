@@ -1,17 +1,17 @@
 {
   "meta": {
     "city": "memphis",
-    "generated": "2026-12-16T18:09:30.720Z",
+    "generated": "2026-12-17T14:29:45.997Z",
     "seed": false,
     "counts": {
-      "AA": 387,
+      "AA": 388,
       "NA": 42,
       "RD": 2
     },
     "sources": {
       "AA": {
         "ok": true,
-        "count": 388,
+        "count": 389,
         "source": "https://www.memphis-aa.org/wp-admin/admin-ajax.php?action=meetings"
       },
       "NA": {
@@ -3673,6 +3673,30 @@
       "region": "Memphis",
       "notes": "Zoom PW: c2b",
       "source": "https://www.memphis-aa.org/meetings/came-to-believe-group-17"
+    },
+    {
+      "id": "aa-collierville-squares-2-d2-1730",
+      "fellowship": "AA",
+      "name": "Collierville Squares",
+      "day": 2,
+      "time": "17:30",
+      "endTime": "18:30",
+      "types": [
+        "Closed"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Collierville United Methodist",
+      "address": "104 N Rowlett St",
+      "city": null,
+      "state": "TN",
+      "zip": null,
+      "lat": 35.0424026,
+      "lng": -89.6659712,
+      "region": "Collierville",
+      "notes": null,
+      "source": "https://www.memphis-aa.org/meetings/collierville-squares-2"
     },
     {
       "id": "aa-common-solutions-2-d2-1730",
