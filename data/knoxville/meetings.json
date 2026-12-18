@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "knoxville",
-    "generated": "2026-12-17T14:29:55.605Z",
+    "generated": "2026-12-18T14:08:55.868Z",
     "seed": false,
     "counts": {
       "AA": 343,
@@ -7961,7 +7961,7 @@
     {
       "id": "aa-tennessee-group-d4-1900",
       "fellowship": "AA",
-      "name": "Tennessee Group",
+      "name": "Tennessee Group - NOT MEETING Thu Dec 24",
       "day": 4,
       "time": "19:00",
       "endTime": "20:00",
