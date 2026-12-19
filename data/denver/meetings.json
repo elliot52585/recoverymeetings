@@ -1,17 +1,17 @@
 {
   "meta": {
     "city": "denver",
-    "generated": "2026-12-18T14:09:28.928Z",
+    "generated": "2026-12-19T13:26:21.731Z",
     "seed": false,
     "counts": {
-      "AA": 1112,
+      "AA": 1111,
       "NA": 155,
       "RD": 15
     },
     "sources": {
       "AA": {
         "ok": true,
-        "count": 1113,
+        "count": 1112,
         "source": "https://daccaa.org/wp-admin/admin-ajax.php?action=meetings"
       },
       "NA": {
@@ -21525,31 +21525,6 @@
       "region": "Denver",
       "notes": "Join via Zoom- ID: 929 3307 6453\nPassword: 757911",
       "source": "https://daccaa.org/meetings/446-1542/"
-    },
-    {
-      "id": "aa-archived-speaker-meeting-d4-1830",
-      "fellowship": "AA",
-      "name": "Archived Speaker Meeting",
-      "day": 4,
-      "time": "18:30",
-      "endTime": "19:30",
-      "types": [
-        "Beginner",
-        "Open"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Church",
-      "address": "7195 Simms St",
-      "city": null,
-      "state": "CO",
-      "zip": null,
-      "lat": 39.8267152,
-      "lng": -105.1293711,
-      "region": "Arvada",
-      "notes": null,
-      "source": "https://daccaa.org/meetings/archived-speaker-meeting/"
     },
     {
       "id": "na-dtc-down-to-change-103305",
