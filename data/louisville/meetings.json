@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "louisville",
-    "generated": "2026-12-20T13:36:52.857Z",
+    "generated": "2026-12-21T17:00:07.689Z",
     "seed": false,
     "counts": {
       "AA": 545,
@@ -11733,7 +11733,7 @@
       "lat": 38.2071284,
       "lng": -85.6486783,
       "region": "Louisville",
-      "notes": null,
+      "notes": "No Meeting Christmas Eve 12-24-26",
       "source": "https://loukyaa.org/meetings/hikes-point-group/"
     },
     {
@@ -13134,31 +13134,6 @@
       "region": "Clark County, IN",
       "notes": "Located in The Recovery Complex next door to the Serenity House",
       "source": "https://loukyaa.org/meetings/beautifully-broken-womens-meeting/"
-    },
-    {
-      "id": "aa-crystal-clear-d5-1800",
-      "fellowship": "AA",
-      "name": "Crystal Clear",
-      "day": 5,
-      "time": "18:00",
-      "endTime": "19:00",
-      "types": [
-        "Discussion",
-        "Open"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Old Long Shots Building",
-      "address": "3309 Camp Ground Rd",
-      "city": null,
-      "state": "KY",
-      "zip": null,
-      "lat": 38.2156971,
-      "lng": -85.8184738,
-      "region": "Louisville",
-      "notes": null,
-      "source": "https://loukyaa.org/meetings/crystal-clear/"
     },
     {
       "id": "aa-flippin-friday-d5-1800",
@@ -15901,6 +15876,31 @@
       "region": "Louisville",
       "notes": "We now have a virtual face for our group.\nuf4lgrp.org",
       "source": "https://loukyaa.org/meetings/unshakable-foundation-4-living-saturday/"
+    },
+    {
+      "id": "aa-crystal-clear-d6-1800",
+      "fellowship": "AA",
+      "name": "Crystal Clear",
+      "day": 6,
+      "time": "18:00",
+      "endTime": "19:00",
+      "types": [
+        "Discussion",
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Old Long Shots Building",
+      "address": "3309 Camp Ground Rd",
+      "city": null,
+      "state": "KY",
+      "zip": null,
+      "lat": 38.2156971,
+      "lng": -85.8184738,
+      "region": "Louisville",
+      "notes": "Moved to Saturday beginning 12-26-26",
+      "source": "https://loukyaa.org/meetings/crystal-clear/"
     },
     {
       "id": "aa-icehouse-group-d6-1800",

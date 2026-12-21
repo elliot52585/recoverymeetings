@@ -1,11 +1,11 @@
 {
   "meta": {
     "city": "atlanta",
-    "generated": "2026-12-20T13:36:46.786Z",
+    "generated": "2026-12-21T17:00:00.884Z",
     "seed": false,
     "counts": {
       "AA": 1378,
-      "NA": 297,
+      "NA": 296,
       "RD": 6
     },
     "sources": {
@@ -15,7 +15,7 @@
       },
       "NA": {
         "ok": true,
-        "count": 297,
+        "count": 296,
         "source": "https://aggregator.bmltenabled.org/main_server/client_interface/json/?switcher=GetSearchResults&lat_val=33.749&long_val=-84.388&geo_width=45&data_field_key=id_bigint,meeting_name,weekday_tinyint,start_time,duration_time,location_text,location_street,location_municipality,location_province,location_postal_code_1,location_info,latitude,longitude,formats,comments,virtual_meeting_link,venue_type"
       },
       "RD": {
@@ -8575,30 +8575,6 @@
       "region": "Cartersville",
       "notes": "S.U.R. Club - New Locations starting Saturday Nov 22, 2025\n140 Douglas St.\nCartersville, GA 30120\n\nFormer location\n12 Elizabeth St, Cartersville, GA 30120, USA",
       "source": "https://atlantaaa.org/meetings/happy-hour-11/"
-    },
-    {
-      "id": "na-men-do-recover-226377",
-      "fellowship": "NA",
-      "name": "Men Do Recover",
-      "day": 1,
-      "time": "18:00",
-      "endTime": "19:00",
-      "types": [
-        "Men"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": null,
-      "address": "222 Meriweather st",
-      "city": "Griffin",
-      "state": "GA",
-      "zip": "30224",
-      "lat": 33.2462379,
-      "lng": -84.2665175,
-      "region": "Griffin",
-      "notes": null,
-      "source": "https://na.org/meetingsearch/"
     },
     {
       "id": "aa-monday-knight-forum-d1-1800",

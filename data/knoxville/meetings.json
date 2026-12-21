@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "knoxville",
-    "generated": "2026-12-20T13:36:27.105Z",
+    "generated": "2026-12-21T16:59:42.007Z",
     "seed": false,
     "counts": {
       "AA": 343,
@@ -7961,7 +7961,7 @@
     {
       "id": "aa-tennessee-group-d4-1900",
       "fellowship": "AA",
-      "name": "Tennessee Group - NOT MEETING Thu Dec 24",
+      "name": "Tennessee Group - Thu Dec 24 at Park 40, 9:30 PM",
       "day": 4,
       "time": "19:00",
       "endTime": "20:00",
@@ -7984,7 +7984,7 @@
       "lat": 35.8931851,
       "lng": -84.0706121,
       "region": "Knox County",
-      "notes": "Fellowship - 6 to 6:45",
+      "notes": "Thursday, Dec 24 only: Tennessee Group meets at 9:30 PM at the Park 40 Club, 9217 Park West Blvd, Suite B1, Knoxville, as part of the Park 40 Club Christmas Alcathon (https://www.etiaa.org/events/park-40-club-christmas-alcathon/). No 7 PM meeting at Ebenezer UMC that night.\n\nFellowship - 6 to 6:45",
       "source": "https://www.etiaa.org/meetings/tennessee-group/"
     },
     {
