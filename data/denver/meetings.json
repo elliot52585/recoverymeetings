@@ -1,17 +1,17 @@
 {
   "meta": {
     "city": "denver",
-    "generated": "2026-12-22T15:09:25.268Z",
+    "generated": "2026-12-23T15:00:59.800Z",
     "seed": false,
     "counts": {
-      "AA": 1111,
+      "AA": 1109,
       "NA": 155,
       "RD": 15
     },
     "sources": {
       "AA": {
         "ok": true,
-        "count": 1112,
+        "count": 1110,
         "source": "https://daccaa.org/wp-admin/admin-ajax.php?action=meetings"
       },
       "NA": {
@@ -11216,30 +11216,6 @@
       "source": "https://daccaa.org/meetings/rule-62-2/"
     },
     {
-      "id": "aa-712-1792-d2-1730",
-      "fellowship": "AA",
-      "name": "Spirit of Recovery",
-      "day": 2,
-      "time": "17:30",
-      "endTime": "18:30",
-      "types": [
-        "Open"
-      ],
-      "online": false,
-      "hybrid": true,
-      "conferenceUrl": "https://us02web.zoom.us/j/88261876411",
-      "venue": "Club",
-      "address": "10576 W Alameda Ave STE 2",
-      "city": null,
-      "state": "CO",
-      "zip": null,
-      "lat": 39.7104243,
-      "lng": -105.1164208,
-      "region": "Lakewood",
-      "notes": "JOIN ONLINE MEETING VIA ZOOM\n\nMEETING ID: 882 6187 6411",
-      "source": "https://daccaa.org/meetings/712-1792/"
-    },
-    {
       "id": "aa-431-959-d2-1730",
       "fellowship": "AA",
       "name": "Vie-Tality",
@@ -20926,30 +20902,6 @@
       "region": "Castle Rock",
       "notes": null,
       "source": "https://daccaa.org/meetings/rule-62-4/"
-    },
-    {
-      "id": "aa-712-1794-d4-1730",
-      "fellowship": "AA",
-      "name": "Spirit of Recovery",
-      "day": 4,
-      "time": "17:30",
-      "endTime": "18:30",
-      "types": [
-        "Open"
-      ],
-      "online": false,
-      "hybrid": true,
-      "conferenceUrl": "https://us02web.zoom.us/j/88261876411",
-      "venue": "Club",
-      "address": "10576 W Alameda Ave STE 2",
-      "city": null,
-      "state": "CO",
-      "zip": null,
-      "lat": 39.7104243,
-      "lng": -105.1164208,
-      "region": "Lakewood",
-      "notes": "JOIN ONLINE MEETING VIA ZOOM\n\nMEETING ID: 882 6187 6411",
-      "source": "https://daccaa.org/meetings/712-1794/"
     },
     {
       "id": "aa-thursday-evening-stagg-d4-1730",
