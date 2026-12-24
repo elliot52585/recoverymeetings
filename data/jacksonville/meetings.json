@@ -1,11 +1,11 @@
 {
   "meta": {
     "city": "jacksonville",
-    "generated": "2026-12-23T15:02:35.636Z",
+    "generated": "2026-12-24T15:00:18.825Z",
     "seed": false,
     "counts": {
       "AA": 698,
-      "NA": 75,
+      "NA": 74,
       "RD": 5
     },
     "sources": {
@@ -16,7 +16,7 @@
       },
       "NA": {
         "ok": true,
-        "count": 77,
+        "count": 76,
         "source": "https://aggregator.bmltenabled.org/main_server/client_interface/json/?switcher=GetSearchResults&lat_val=30.3322&long_val=-81.6557&geo_width=45&data_field_key=id_bigint,meeting_name,weekday_tinyint,start_time,duration_time,location_text,location_street,location_municipality,location_province,location_postal_code_1,location_info,latitude,longitude,formats,comments,virtual_meeting_link,venue_type"
       },
       "RD": {
@@ -12286,7 +12286,7 @@
     {
       "id": "rd-recovery-dharma-at-discover-and-recover-d4-1700",
       "fellowship": "RD",
-      "name": "Recovery Dharma at Discover and Recover",
+      "name": "Recovery Dharma at Discover and Recover **Not meeting this Thursday 12/24 and 12/31/2026**",
       "day": 4,
       "time": "17:00",
       "endTime": "18:00",
@@ -12305,7 +12305,7 @@
       "lat": 29.924608,
       "lng": -81.326775,
       "region": "Florida",
-      "notes": "Beginners Meeting, Meditation, Open Discussion",
+      "notes": "Beginners Meeting, Meditation, Open Discussion\n\n**We are not meeting Thursday 12/24 and 12/31/2026 due to the holidays. We will resume on 01/07/2027. Thank you for your understanding!**",
       "source": "https://recoverydharma.org/meetings/recovery-dharma-at-discover-and-recover/"
     },
     {
@@ -12803,32 +12803,6 @@
       "region": "Fernandina Beach",
       "notes": "Disccusion",
       "source": "https://neflaa.org/meetings/fernandina-beach-group-13/"
-    },
-    {
-      "id": "na-gratitude-131846",
-      "fellowship": "NA",
-      "name": "Gratitude",
-      "day": 4,
-      "time": "18:30",
-      "endTime": "19:30",
-      "types": [
-        "Open",
-        "VAR",
-        "SPK"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "St. Andrews Lutheran Church",
-      "address": "1801 Beach Blvd",
-      "city": "Jacksonville Beach",
-      "state": "FL",
-      "zip": "32250",
-      "lat": 30.2886108,
-      "lng": -81.4100694,
-      "region": "Jacksonville Beach",
-      "notes": "09/17 ONLY WILL BE DOWNSTAIRS",
-      "source": "https://na.org/meetingsearch/"
     },
     {
       "id": "aa-keep-it-simple-4-d4-1830",

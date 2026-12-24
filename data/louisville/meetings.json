@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "louisville",
-    "generated": "2026-12-23T15:00:53.188Z",
+    "generated": "2026-12-24T14:58:33.924Z",
     "seed": false,
     "counts": {
       "AA": 545,
@@ -14816,7 +14816,7 @@
       "lat": 38.2739755,
       "lng": -85.6439687,
       "region": "Louisville",
-      "notes": "Room #250",
+      "notes": "Room #250\n\nNO MEETING Saturday 12/26/2026",
       "source": "https://loukyaa.org/meetings/saturday-morning-meditation-group/"
     },
     {
