@@ -1,11 +1,11 @@
 {
   "meta": {
     "city": "west-palm-beach",
-    "generated": "2026-12-24T15:00:51.283Z",
+    "generated": "2026-12-25T14:59:57.163Z",
     "seed": false,
     "counts": {
       "AA": 506,
-      "NA": 267,
+      "NA": 266,
       "RD": 5
     },
     "sources": {
@@ -16,7 +16,7 @@
       },
       "NA": {
         "ok": true,
-        "count": 273,
+        "count": 272,
         "source": "https://aggregator.bmltenabled.org/main_server/client_interface/json/?switcher=GetSearchResults&lat_val=26.7153&long_val=-80.0534&geo_width=45&data_field_key=id_bigint,meeting_name,weekday_tinyint,start_time,duration_time,location_text,location_street,location_municipality,location_province,location_postal_code_1,location_info,latitude,longitude,formats,comments,virtual_meeting_link,venue_type"
       },
       "RD": {
@@ -7602,28 +7602,6 @@
       "lng": -80.1428147,
       "region": "Fort Lauderdale",
       "notes": "East of SW 4th Ave.",
-      "source": "https://na.org/meetingsearch/"
-    },
-    {
-      "id": "na-recovery-exchange-170958",
-      "fellowship": "NA",
-      "name": "Recovery Exchange",
-      "day": 2,
-      "time": "19:00",
-      "endTime": "20:00",
-      "types": [],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": null,
-      "address": "451 Banks Road",
-      "city": "Margate",
-      "state": "FL",
-      "zip": "33063",
-      "lat": 26.236812,
-      "lng": -80.1947256,
-      "region": "Margate",
-      "notes": "Apt. #8, Fire pit by the lake",
       "source": "https://na.org/meetingsearch/"
     },
     {

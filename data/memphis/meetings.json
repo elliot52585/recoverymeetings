@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "memphis",
-    "generated": "2026-12-24T14:57:57.553Z",
+    "generated": "2026-12-25T14:57:10.853Z",
     "seed": false,
     "counts": {
       "AA": 388,
@@ -5796,7 +5796,6 @@
       "endTime": null,
       "types": [
         "Closed",
-        "Men",
         "Wheelchair accessible"
       ],
       "online": false,
