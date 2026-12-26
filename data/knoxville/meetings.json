@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "knoxville",
-    "generated": "2026-12-25T14:57:19.841Z",
+    "generated": "2026-12-26T14:20:04.848Z",
     "seed": false,
     "counts": {
       "AA": 343,
@@ -9461,7 +9461,7 @@
     {
       "id": "aa-get-in-the-car-d5-1900",
       "fellowship": "AA",
-      "name": "Get in the Car (2nd Friday only) - NOT MEETING Fri Dec 25",
+      "name": "Get in the Car (2nd Friday only) - NOT MEETING Fri Jan 1",
       "day": 5,
       "time": "19:00",
       "endTime": "20:00",
