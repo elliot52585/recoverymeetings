@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "jacksonville",
-    "generated": "2026-12-26T14:22:08.515Z",
+    "generated": "2026-12-27T14:44:51.150Z",
     "seed": false,
     "counts": {
       "AA": 698,
@@ -1075,6 +1075,30 @@
       "source": "https://neflaa.org/meetings/village-womens-11th-step-meditation-meeting/"
     },
     {
+      "id": "na-a-vision-of-hope-86283",
+      "fellowship": "NA",
+      "name": "A Vision of Hope",
+      "day": 0,
+      "time": "17:00",
+      "endTime": "18:00",
+      "types": [
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": null,
+      "address": "3910 Lewis Speedway",
+      "city": "St Augustine",
+      "state": "FL",
+      "zip": "32084",
+      "lat": 29.9391795,
+      "lng": -81.339759,
+      "region": "St Augustine",
+      "notes": "Suite #1102",
+      "source": "https://na.org/meetingsearch/"
+    },
+    {
       "id": "na-a-vision-of-hope-147211",
       "fellowship": "NA",
       "name": "A Vision of Hope",
@@ -1098,30 +1122,6 @@
       "lng": -81.3398493,
       "region": "St. Augustine",
       "notes": null,
-      "source": "https://na.org/meetingsearch/"
-    },
-    {
-      "id": "na-a-vision-of-hope-86283",
-      "fellowship": "NA",
-      "name": "A Vision of Hope",
-      "day": 0,
-      "time": "17:00",
-      "endTime": "18:00",
-      "types": [
-        "Open"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": null,
-      "address": "3910 Lewis Speedway",
-      "city": "St Augustine",
-      "state": "FL",
-      "zip": "32084",
-      "lat": 29.9391795,
-      "lng": -81.339759,
-      "region": "St Augustine",
-      "notes": "Suite #1102",
       "source": "https://na.org/meetingsearch/"
     },
     {
@@ -1523,20 +1523,19 @@
       "source": "https://neflaa.org/meetings/callahan-group/"
     },
     {
-      "id": "na-clean-and-serene-226288",
+      "id": "na-clean-and-serene-84563",
       "fellowship": "NA",
       "name": "Clean and Serene",
       "day": 0,
       "time": "19:00",
       "endTime": "20:00",
       "types": [
-        "Discussion",
         "Open",
-        "SPK"
+        "JFT"
       ],
       "online": true,
       "hybrid": false,
-      "conferenceUrl": "https://zoom.us/j/468934945",
+      "conferenceUrl": null,
       "venue": null,
       "address": null,
       "city": null,
@@ -1545,7 +1544,7 @@
       "lat": 29.9109642,
       "lng": -81.3729372,
       "region": null,
-      "notes": "Zoom Mtg ID: 468-934-945",
+      "notes": null,
       "source": "https://na.org/meetingsearch/"
     },
     {
@@ -6958,30 +6957,6 @@
       "source": "https://na.org/meetingsearch/"
     },
     {
-      "id": "na-a-vision-of-hope-226256",
-      "fellowship": "NA",
-      "name": "A Vision of Hope",
-      "day": 2,
-      "time": "18:30",
-      "endTime": "19:30",
-      "types": [
-        "Open"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": null,
-      "address": "3910 Lewis Speedway",
-      "city": "St Augustine",
-      "state": "FL",
-      "zip": "32084",
-      "lat": 29.9391795,
-      "lng": -81.339759,
-      "region": "St Augustine",
-      "notes": "Suite #1102",
-      "source": "https://na.org/meetingsearch/"
-    },
-    {
       "id": "na-a-vision-of-hope-156480",
       "fellowship": "NA",
       "name": "A Vision of Hope",
@@ -7005,6 +6980,30 @@
       "lng": -81.3398493,
       "region": "St. Augustine",
       "notes": null,
+      "source": "https://na.org/meetingsearch/"
+    },
+    {
+      "id": "na-a-vision-of-hope-226256",
+      "fellowship": "NA",
+      "name": "A Vision of Hope",
+      "day": 2,
+      "time": "18:30",
+      "endTime": "19:30",
+      "types": [
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": null,
+      "address": "3910 Lewis Speedway",
+      "city": "St Augustine",
+      "state": "FL",
+      "zip": "32084",
+      "lat": 29.9391795,
+      "lng": -81.339759,
+      "region": "St Augustine",
+      "notes": "Suite #1102",
       "source": "https://na.org/meetingsearch/"
     },
     {
@@ -18385,30 +18384,6 @@
       "source": "https://neflaa.org/meetings/crossroad-group/"
     },
     {
-      "id": "na-a-vision-of-hope-226259",
-      "fellowship": "NA",
-      "name": "A Vision of Hope",
-      "day": 6,
-      "time": "15:00",
-      "endTime": "16:00",
-      "types": [
-        "Open"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": null,
-      "address": "3910 Lewis Speedway",
-      "city": "St Augustine",
-      "state": "FL",
-      "zip": "32084",
-      "lat": 29.9391795,
-      "lng": -81.339759,
-      "region": "St Augustine",
-      "notes": "Suite #1102",
-      "source": "https://na.org/meetingsearch/"
-    },
-    {
       "id": "na-a-vision-of-hope-153304",
       "fellowship": "NA",
       "name": "A Vision of Hope",
@@ -18432,6 +18407,30 @@
       "lng": -81.3398493,
       "region": "St. Augustine",
       "notes": null,
+      "source": "https://na.org/meetingsearch/"
+    },
+    {
+      "id": "na-a-vision-of-hope-226259",
+      "fellowship": "NA",
+      "name": "A Vision of Hope",
+      "day": 6,
+      "time": "15:00",
+      "endTime": "16:00",
+      "types": [
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": null,
+      "address": "3910 Lewis Speedway",
+      "city": "St Augustine",
+      "state": "FL",
+      "zip": "32084",
+      "lat": 29.9391795,
+      "lng": -81.339759,
+      "region": "St Augustine",
+      "notes": "Suite #1102",
       "source": "https://na.org/meetingsearch/"
     },
     {

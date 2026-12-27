@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "knoxville",
-    "generated": "2026-12-26T14:20:04.848Z",
+    "generated": "2026-12-27T14:42:44.645Z",
     "seed": false,
     "counts": {
       "AA": 343,
@@ -4988,7 +4988,7 @@
       "source": "https://www.etiaa.org/meetings/kodak-2/"
     },
     {
-      "id": "na-little-river-group-155225",
+      "id": "na-little-river-group-13944",
       "fellowship": "NA",
       "name": "Little River Group",
       "day": 2,
@@ -4997,7 +4997,7 @@
       "types": [
         "Closed",
         "Discussion",
-        "Women",
+        "Men",
         "Non-smoking",
         "Children welcome",
         "H"
@@ -7961,7 +7961,7 @@
     {
       "id": "aa-tennessee-group-d4-1900",
       "fellowship": "AA",
-      "name": "Tennessee Group - Thu Dec 24 at Park 40, 9:30 PM",
+      "name": "Tennessee Group",
       "day": 4,
       "time": "19:00",
       "endTime": "20:00",
@@ -7984,7 +7984,7 @@
       "lat": 35.8931851,
       "lng": -84.0706121,
       "region": "Knox County",
-      "notes": "Thursday, Dec 24 only: Tennessee Group meets at 9:30 PM at the Park 40 Club, 9217 Park West Blvd, Suite B1, Knoxville, as part of the Park 40 Club Christmas Alcathon (https://www.etiaa.org/events/park-40-club-christmas-alcathon/). No 7 PM meeting at Ebenezer UMC that night.\n\nFellowship - 6 to 6:45",
+      "notes": "Fellowship - 6 to 6:45",
       "source": "https://www.etiaa.org/meetings/tennessee-group/"
     },
     {
