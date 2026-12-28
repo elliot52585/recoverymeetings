@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "miami",
-    "generated": "2026-12-27T14:43:55.383Z",
+    "generated": "2026-12-28T17:59:50.203Z",
     "seed": false,
     "counts": {
       "NA": 357,
@@ -3769,33 +3769,6 @@
       "lng": -80.1489184,
       "region": "Hollywood",
       "notes": "Meets the 4th Tuesday of every month. Not a recovery meeting.",
-      "source": "https://na.org/meetingsearch/"
-    },
-    {
-      "id": "na-you-are-not-alone-171444",
-      "fellowship": "NA",
-      "name": "You Are Not Alone",
-      "day": 2,
-      "time": "19:30",
-      "endTime": "20:30",
-      "types": [
-        "Open",
-        "VAR",
-        "HP",
-        "IL"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Unity Room",
-      "address": "6600 sw 62 Ave",
-      "city": "South Miami",
-      "state": "FL",
-      "zip": "33143",
-      "lat": 25.7093981,
-      "lng": -80.2939533,
-      "region": "South Miami",
-      "notes": "small room — Mental Health in Recovery",
       "source": "https://na.org/meetingsearch/"
     },
     {
@@ -8775,6 +8748,33 @@
       "lng": -80.2653481,
       "region": "Tamarac",
       "notes": null,
+      "source": "https://na.org/meetingsearch/"
+    },
+    {
+      "id": "na-you-are-not-alone-171444",
+      "fellowship": "NA",
+      "name": "You Are Not Alone",
+      "day": 6,
+      "time": "18:00",
+      "endTime": "19:00",
+      "types": [
+        "Open",
+        "VAR",
+        "HP",
+        "IL"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "So Miami Lutheran Church",
+      "address": "7190 Sunset Dr",
+      "city": "South Miami",
+      "state": "FL",
+      "zip": "33143",
+      "lat": 25.7022582,
+      "lng": -80.3091237,
+      "region": "South Miami",
+      "notes": "In library — Mental Health in Recovery",
       "source": "https://na.org/meetingsearch/"
     },
     {
