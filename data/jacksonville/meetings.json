@@ -1,11 +1,11 @@
 {
   "meta": {
     "city": "jacksonville",
-    "generated": "2026-12-28T18:00:50.595Z",
+    "generated": "2026-12-29T15:55:22.159Z",
     "seed": false,
     "counts": {
       "AA": 698,
-      "NA": 74,
+      "NA": 75,
       "RD": 5
     },
     "sources": {
@@ -16,7 +16,7 @@
       },
       "NA": {
         "ok": true,
-        "count": 76,
+        "count": 77,
         "source": "https://aggregator.bmltenabled.org/main_server/client_interface/json/?switcher=GetSearchResults&lat_val=30.3322&long_val=-81.6557&geo_width=45&data_field_key=id_bigint,meeting_name,weekday_tinyint,start_time,duration_time,location_text,location_street,location_municipality,location_province,location_postal_code_1,location_info,latitude,longitude,formats,comments,virtual_meeting_link,venue_type"
       },
       "RD": {
@@ -12804,6 +12804,32 @@
       "source": "https://neflaa.org/meetings/fernandina-beach-group-13/"
     },
     {
+      "id": "na-gratitude-233621",
+      "fellowship": "NA",
+      "name": "Gratitude",
+      "day": 4,
+      "time": "18:30",
+      "endTime": "19:30",
+      "types": [
+        "Open",
+        "VAR",
+        "SPK"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "St. Andrews Lutheran Church",
+      "address": "1801 Beach Blvd",
+      "city": "Jacksonville Beach",
+      "state": "FL",
+      "zip": "32250",
+      "lat": 30.2886108,
+      "lng": -81.4100694,
+      "region": "Jacksonville Beach",
+      "notes": null,
+      "source": "https://na.org/meetingsearch/"
+    },
+    {
       "id": "aa-keep-it-simple-4-d4-1830",
       "fellowship": "AA",
       "name": "Keep It Simple",
@@ -18950,12 +18976,12 @@
       "hybrid": false,
       "conferenceUrl": null,
       "venue": null,
-      "address": "1100 Stockton St",
+      "address": "900 Bridier St",
       "city": "Jacksonville",
       "state": "FL",
-      "zip": "32204",
-      "lat": 30.312694,
-      "lng": -81.6890996,
+      "zip": "32206",
+      "lat": 30.3345767,
+      "lng": -81.6382703,
       "region": "Jacksonville",
       "notes": null,
       "source": "https://na.org/meetingsearch/"

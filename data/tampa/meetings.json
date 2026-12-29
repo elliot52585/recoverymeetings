@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "tampa",
-    "generated": "2026-12-28T18:00:41.170Z",
+    "generated": "2026-12-29T15:55:14.455Z",
     "seed": false,
     "counts": {
       "NA": 337,
@@ -661,6 +661,28 @@
       "source": "https://na.org/meetingsearch/"
     },
     {
+      "id": "rd-sunday-night-st-pete-d0-1600",
+      "fellowship": "RD",
+      "name": "Sunday Night - St. Pete",
+      "day": 0,
+      "time": "16:00",
+      "endTime": "17:00",
+      "types": [],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Tampa Bay Recovery Center",
+      "address": "6501 1st Ave S",
+      "city": null,
+      "state": "FL",
+      "zip": null,
+      "lat": 27.7702421,
+      "lng": -82.7266121,
+      "region": "Florida",
+      "notes": "When you enter the building, go all the way back and then to the left.",
+      "source": "https://recoverydharma.org/meetings/sunday-night-st-pete/"
+    },
+    {
       "id": "na-just-for-today-156134",
       "fellowship": "NA",
       "name": "Just For Today",
@@ -1101,28 +1123,6 @@
       "region": "New Port Richey",
       "notes": "East Side Entrance — Name/Initial",
       "source": "https://na.org/meetingsearch/"
-    },
-    {
-      "id": "rd-sunday-night-st-pete-d0-1900",
-      "fellowship": "RD",
-      "name": "Sunday Night - St. Pete",
-      "day": 0,
-      "time": "19:00",
-      "endTime": "20:00",
-      "types": [],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Tampa Bay Recovery Center",
-      "address": "6501 1st Ave S",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 27.7702421,
-      "lng": -82.7266121,
-      "region": "Florida",
-      "notes": "When you enter the building, go all the way back and then to the left.",
-      "source": "https://recoverydharma.org/meetings/sunday-night-st-pete/"
     },
     {
       "id": "na-sunday-serenity-228959",
