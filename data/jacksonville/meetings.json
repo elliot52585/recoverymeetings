@@ -1,17 +1,17 @@
 {
   "meta": {
     "city": "jacksonville",
-    "generated": "2026-12-29T15:55:22.159Z",
+    "generated": "2026-12-30T15:23:33.185Z",
     "seed": false,
     "counts": {
-      "AA": 698,
+      "AA": 683,
       "NA": 75,
       "RD": 5
     },
     "sources": {
       "AA": {
         "ok": true,
-        "count": 709,
+        "count": 694,
         "source": "https://neflaa.org/wp-admin/admin-ajax.php?action=meetings"
       },
       "NA": {
@@ -2382,56 +2382,6 @@
       "source": "https://neflaa.org/meetings/design-for-living/"
     },
     {
-      "id": "aa-fernandina-beach-group-2-d1-0700",
-      "fellowship": "AA",
-      "name": "Fernandina Beach Group",
-      "day": 1,
-      "time": "07:00",
-      "endTime": null,
-      "types": [
-        "Closed",
-        "Discussion"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "906 S 7th St, Fernandina Beach 32034",
-      "address": "906 S 7th St",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.6592425,
-      "lng": -81.4610601,
-      "region": "Fernandina Beach",
-      "notes": null,
-      "source": "https://neflaa.org/meetings/fernandina-beach-group-2/"
-    },
-    {
-      "id": "aa-fernandina-beach-group-23-d1-0700",
-      "fellowship": "AA",
-      "name": "Fernandina Beach Group",
-      "day": 1,
-      "time": "07:00",
-      "endTime": "08:00",
-      "types": [
-        "Literature",
-        "Open"
-      ],
-      "online": true,
-      "hybrid": false,
-      "conferenceUrl": "https://zoom.us/j/82739813313",
-      "venue": "Jacksonville",
-      "address": "Jacksonville",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.3297566,
-      "lng": -81.6591529,
-      "region": "Zoom",
-      "notes": "Emotional Sobriety\nZoom ID: 827 3981 3313\nPW: 0236",
-      "source": "https://neflaa.org/meetings/fernandina-beach-group-23/"
-    },
-    {
       "id": "aa-fiesta-group-4-d1-0700",
       "fellowship": "AA",
       "name": "Fiesta Group",
@@ -2555,31 +2505,6 @@
       "region": "St. Augustine",
       "notes": "Other Literature Study",
       "source": "https://neflaa.org/meetings/winning-game-group/"
-    },
-    {
-      "id": "aa-yulee-group-1-d1-0700",
-      "fellowship": "AA",
-      "name": "Yulee Group",
-      "day": 1,
-      "time": "07:00",
-      "endTime": null,
-      "types": [
-        "Open",
-        "Discussion"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": null,
-      "address": "6 Koen Ln",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.6340596,
-      "lng": -81.6048957,
-      "region": "Yulee",
-      "notes": null,
-      "source": "https://neflaa.org/meetings/yulee-group-1/"
     },
     {
       "id": "aa-central-group-6-d1-0800",
@@ -5529,56 +5454,6 @@
       "source": "https://neflaa.org/meetings/central-group-10/"
     },
     {
-      "id": "aa-fernandina-beach-group-5-d2-0700",
-      "fellowship": "AA",
-      "name": "Fernandina Beach Group",
-      "day": 2,
-      "time": "07:00",
-      "endTime": null,
-      "types": [
-        "Closed"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "906 S 7th St, Fernandina Beach 32034",
-      "address": "906 S 7th St",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.6592425,
-      "lng": -81.4610601,
-      "region": "Fernandina Beach",
-      "notes": "Disccusion",
-      "source": "https://neflaa.org/meetings/fernandina-beach-group-5/"
-    },
-    {
-      "id": "aa-fernandina-beach-group-24-d2-0700",
-      "fellowship": "AA",
-      "name": "Fernandina Beach Group",
-      "day": 2,
-      "time": "07:00",
-      "endTime": "08:00",
-      "types": [
-        "12x12",
-        "Literature",
-        "Open"
-      ],
-      "online": false,
-      "hybrid": true,
-      "conferenceUrl": "https://zoom.us/j/82739813313",
-      "venue": "Jacksonville, FL",
-      "address": "907 S 7th St",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.6592512,
-      "lng": -81.4615746,
-      "region": "Fernandina Beach",
-      "notes": "O-D-TBS\n\nZoom ID: 827 3981 3313\nPW: 0236",
-      "source": "https://neflaa.org/meetings/fernandina-beach-group-24/"
-    },
-    {
       "id": "aa-fiesta-group-9-d2-0700",
       "fellowship": "AA",
       "name": "Fiesta Group",
@@ -5679,31 +5554,6 @@
       "region": "St. Augustine",
       "notes": "Other Literature Study",
       "source": "https://neflaa.org/meetings/winning-game-group-1/"
-    },
-    {
-      "id": "aa-yulee-group-4-d2-0700",
-      "fellowship": "AA",
-      "name": "Yulee Group",
-      "day": 2,
-      "time": "07:00",
-      "endTime": null,
-      "types": [
-        "Open",
-        "Discussion"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": null,
-      "address": "6 Koen Ln",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.6340596,
-      "lng": -81.6048957,
-      "region": "Yulee",
-      "notes": null,
-      "source": "https://neflaa.org/meetings/yulee-group-4/"
     },
     {
       "id": "aa-central-group-11-d2-0800",
@@ -8437,55 +8287,6 @@
       "source": "https://neflaa.org/meetings/central-group-16/"
     },
     {
-      "id": "aa-fernandina-beach-group-8-d3-0700",
-      "fellowship": "AA",
-      "name": "Fernandina Beach Group",
-      "day": 3,
-      "time": "07:00",
-      "endTime": null,
-      "types": [
-        "Closed"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "906 S 7th St, Fernandina Beach 32034",
-      "address": "906 S 7th St",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.6592425,
-      "lng": -81.4610601,
-      "region": "Fernandina Beach",
-      "notes": "Disccusion",
-      "source": "https://neflaa.org/meetings/fernandina-beach-group-8/"
-    },
-    {
-      "id": "aa-fernandina-beach-group-25-d3-0700",
-      "fellowship": "AA",
-      "name": "Fernandina Beach Group",
-      "day": 3,
-      "time": "07:00",
-      "endTime": "08:00",
-      "types": [
-        "Discussion",
-        "Open"
-      ],
-      "online": true,
-      "hybrid": false,
-      "conferenceUrl": "https://zoom.us/j/82739813313",
-      "venue": "Jacksonville",
-      "address": "Jacksonville",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.3297566,
-      "lng": -81.6591529,
-      "region": "Zoom",
-      "notes": "Zoom ID: 827 3981 3313\nPW: 0236",
-      "source": "https://neflaa.org/meetings/fernandina-beach-group-25/"
-    },
-    {
       "id": "aa-fiesta-group-13-d3-0700",
       "fellowship": "AA",
       "name": "Fiesta Group",
@@ -8584,31 +8385,6 @@
       "region": "St. Augustine",
       "notes": "Other Literature Study",
       "source": "https://neflaa.org/meetings/winning-game-group-2/"
-    },
-    {
-      "id": "aa-yulee-group-7-d3-0700",
-      "fellowship": "AA",
-      "name": "Yulee Group",
-      "day": 3,
-      "time": "07:00",
-      "endTime": null,
-      "types": [
-        "Open",
-        "Discussion"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": null,
-      "address": "6 Koen Ln",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.6340596,
-      "lng": -81.6048957,
-      "region": "Yulee",
-      "notes": null,
-      "source": "https://neflaa.org/meetings/yulee-group-7/"
     },
     {
       "id": "aa-central-group-17-d3-0800",
@@ -11358,56 +11134,6 @@
       "source": "https://neflaa.org/meetings/central-group-22/"
     },
     {
-      "id": "aa-fernandina-beach-group-11-d4-0700",
-      "fellowship": "AA",
-      "name": "Fernandina Beach Group",
-      "day": 4,
-      "time": "07:00",
-      "endTime": null,
-      "types": [
-        "Closed"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "906 S 7th St, Fernandina Beach 32034",
-      "address": "906 S 7th St",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.6592425,
-      "lng": -81.4610601,
-      "region": "Fernandina Beach",
-      "notes": "Disccusion",
-      "source": "https://neflaa.org/meetings/fernandina-beach-group-11/"
-    },
-    {
-      "id": "aa-fernandina-beach-group-26-d4-0700",
-      "fellowship": "AA",
-      "name": "Fernandina Beach Group",
-      "day": 4,
-      "time": "07:00",
-      "endTime": "08:00",
-      "types": [
-        "Big Book",
-        "Literature",
-        "Open"
-      ],
-      "online": true,
-      "hybrid": false,
-      "conferenceUrl": "https://zoom.us/j/82739813313",
-      "venue": "Jacksonville",
-      "address": "Jacksonville",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.3297566,
-      "lng": -81.6591529,
-      "region": "Zoom",
-      "notes": "Zoom ID: 827-3981-3313\nPW: 0236",
-      "source": "https://neflaa.org/meetings/fernandina-beach-group-26/"
-    },
-    {
       "id": "aa-fiesta-group-17-d4-0700",
       "fellowship": "AA",
       "name": "Fiesta Group",
@@ -11507,31 +11233,6 @@
       "region": "St. Augustine",
       "notes": "Book Study",
       "source": "https://neflaa.org/meetings/winning-game-group-3/"
-    },
-    {
-      "id": "aa-yulee-group-9-d4-0700",
-      "fellowship": "AA",
-      "name": "Yulee Group",
-      "day": 4,
-      "time": "07:00",
-      "endTime": null,
-      "types": [
-        "Open",
-        "Discussion"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": null,
-      "address": "6 Koen Ln",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.6340596,
-      "lng": -81.6048957,
-      "region": "Yulee",
-      "notes": null,
-      "source": "https://neflaa.org/meetings/yulee-group-9/"
     },
     {
       "id": "aa-central-group-23-d4-0800",
@@ -14171,55 +13872,6 @@
       "source": "https://neflaa.org/meetings/central-group-28/"
     },
     {
-      "id": "aa-fernandina-beach-group-14-d5-0700",
-      "fellowship": "AA",
-      "name": "Fernandina Beach Group",
-      "day": 5,
-      "time": "07:00",
-      "endTime": null,
-      "types": [
-        "Closed"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "906 S 7th St, Fernandina Beach 32034",
-      "address": "906 S 7th St",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.6592425,
-      "lng": -81.4610601,
-      "region": "Fernandina Beach",
-      "notes": "Disccusion",
-      "source": "https://neflaa.org/meetings/fernandina-beach-group-14/"
-    },
-    {
-      "id": "aa-fernandina-beach-group-27-d5-0700",
-      "fellowship": "AA",
-      "name": "Fernandina Beach Group",
-      "day": 5,
-      "time": "07:00",
-      "endTime": "08:00",
-      "types": [
-        "Literature",
-        "Open"
-      ],
-      "online": true,
-      "hybrid": false,
-      "conferenceUrl": "https://zoom.us/j/82739813313",
-      "venue": "Jacksonville",
-      "address": "Jacksonville",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.3297566,
-      "lng": -81.6591529,
-      "region": "Zoom",
-      "notes": "Came to Believe\nZoom ID: 827 3981 3313\nPW: 0236",
-      "source": "https://neflaa.org/meetings/fernandina-beach-group-27/"
-    },
-    {
       "id": "aa-fiesta-group-21-d5-0700",
       "fellowship": "AA",
       "name": "Fiesta Group",
@@ -14343,31 +13995,6 @@
       "region": "St. Augustine",
       "notes": null,
       "source": "https://neflaa.org/meetings/winning-game-group-4/"
-    },
-    {
-      "id": "aa-yulee-group-12-d5-0700",
-      "fellowship": "AA",
-      "name": "Yulee Group",
-      "day": 5,
-      "time": "07:00",
-      "endTime": null,
-      "types": [
-        "Open",
-        "Discussion"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": null,
-      "address": "6 Koen Ln",
-      "city": null,
-      "state": "FL",
-      "zip": null,
-      "lat": 30.6340596,
-      "lng": -81.6048957,
-      "region": "Yulee",
-      "notes": null,
-      "source": "https://neflaa.org/meetings/yulee-group-12/"
     },
     {
       "id": "aa-intensive-care-group-d5-0730",

@@ -1,10 +1,10 @@
 {
   "meta": {
     "city": "nashville",
-    "generated": "2026-12-29T15:52:53.021Z",
+    "generated": "2026-12-30T15:21:09.906Z",
     "seed": false,
     "counts": {
-      "AA": 871,
+      "AA": 872,
       "NA": 170,
       "SLAA": 7,
       "GA": 2,
@@ -20,7 +20,7 @@
     "sources": {
       "AA": {
         "ok": true,
-        "count": 872,
+        "count": 873,
         "source": "https://aanashville.org/wp-admin/admin-ajax.php?action=meetings"
       },
       "NA": {
@@ -20945,6 +20945,31 @@
       "region": "Nashville",
       "notes": "Tel. 615-327-3909",
       "source": "https://aanashville.org/meetings/202-friendship-house-26/"
+    },
+    {
+      "id": "aa-happy-hour-d5-1730",
+      "fellowship": "AA",
+      "name": "Happy Hour",
+      "day": 5,
+      "time": "17:30",
+      "endTime": "18:30",
+      "types": [
+        "Closed",
+        "Discussion"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "First United Methodist Church",
+      "address": "415 W Main St",
+      "city": null,
+      "state": "TN",
+      "zip": null,
+      "lat": 36.2096171,
+      "lng": -86.3003933,
+      "region": "Lebanon",
+      "notes": null,
+      "source": "https://aanashville.org/meetings/happy-hour/"
     },
     {
       "id": "na-happy-hour-106063",

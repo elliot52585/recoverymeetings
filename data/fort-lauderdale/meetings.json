@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "fort-lauderdale",
-    "generated": "2026-12-29T15:55:45.429Z",
+    "generated": "2026-12-30T15:23:58.983Z",
     "seed": false,
     "counts": {
       "NA": 466,
@@ -5166,33 +5166,6 @@
       "source": "https://na.org/meetingsearch/"
     },
     {
-      "id": "na-women-of-substance-183753",
-      "fellowship": "NA",
-      "name": "Women Of Substance",
-      "day": 2,
-      "time": "20:00",
-      "endTime": "21:00",
-      "types": [
-        "Open",
-        "Women",
-        "Wheelchair accessible",
-        "HP"
-      ],
-      "online": false,
-      "hybrid": false,
-      "conferenceUrl": null,
-      "venue": "Safety Town",
-      "address": "520 Ramblewood Drive",
-      "city": "Coral Springs",
-      "state": "FL",
-      "zip": "33071",
-      "lat": 26.238134,
-      "lng": -80.2387533,
-      "region": "Coral Springs",
-      "notes": "Behind Middle School, North of Atlantic Boulevard ***NOTE:  THIS IS A WOMEN'S MEETING***",
-      "source": "https://na.org/meetingsearch/"
-    },
-    {
       "id": "na-best-meeting-ever-173104",
       "fellowship": "NA",
       "name": "Best Meeting Ever",
@@ -8451,6 +8424,33 @@
       "lng": -80.0945651,
       "region": "Boca Raton",
       "notes": null,
+      "source": "https://na.org/meetingsearch/"
+    },
+    {
+      "id": "na-women-of-substance-183753",
+      "fellowship": "NA",
+      "name": "Women Of Substance",
+      "day": 4,
+      "time": "19:00",
+      "endTime": "20:00",
+      "types": [
+        "Open",
+        "Women",
+        "Wheelchair accessible",
+        "HP"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": null,
+      "address": "5400 W. Atlantic Blvd.",
+      "city": "Margate",
+      "state": "FL",
+      "zip": "33063",
+      "lat": 26.234973,
+      "lng": -80.20016,
+      "region": "Margate",
+      "notes": "***NOTE:  THIS IS A WOMEN'S MEETING*** — ***MEETS ON THIS NEW DAY AND AT THIS NEW LOCATION STARTING JANUARY 7, 2027***",
       "source": "https://na.org/meetingsearch/"
     },
     {
