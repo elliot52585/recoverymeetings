@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "tampa",
-    "generated": "2026-12-30T15:23:25.585Z",
+    "generated": "2026-12-31T15:33:22.730Z",
     "seed": false,
     "counts": {
       "NA": 337,
@@ -667,7 +667,9 @@
       "day": 0,
       "time": "16:00",
       "endTime": "17:00",
-      "types": [],
+      "types": [
+        "WA"
+      ],
       "online": false,
       "hybrid": false,
       "conferenceUrl": null,

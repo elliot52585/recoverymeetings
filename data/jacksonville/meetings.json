@@ -1,17 +1,17 @@
 {
   "meta": {
     "city": "jacksonville",
-    "generated": "2026-12-30T15:23:33.185Z",
+    "generated": "2026-12-31T15:33:29.164Z",
     "seed": false,
     "counts": {
-      "AA": 683,
+      "AA": 684,
       "NA": 75,
       "RD": 5
     },
     "sources": {
       "AA": {
         "ok": true,
-        "count": 694,
+        "count": 695,
         "source": "https://neflaa.org/wp-admin/admin-ajax.php?action=meetings"
       },
       "NA": {
@@ -1444,6 +1444,31 @@
       "region": "Orange Park",
       "notes": "Ladies, Handicap Friendly",
       "source": "https://neflaa.org/meetings/sojourn-group/"
+    },
+    {
+      "id": "aa-solution-middleburg-d0-1830",
+      "fellowship": "AA",
+      "name": "Solution Middleburg",
+      "day": 0,
+      "time": "18:30",
+      "endTime": "19:30",
+      "types": [
+        "Discussion",
+        "Open"
+      ],
+      "online": false,
+      "hybrid": false,
+      "conferenceUrl": null,
+      "venue": "Christian Faith Center",
+      "address": "4021 Everett Ave",
+      "city": null,
+      "state": "FL",
+      "zip": null,
+      "lat": 30.0686117,
+      "lng": -81.8683609,
+      "region": "Middleburg",
+      "notes": "Christian Faith Center",
+      "source": "https://neflaa.org/meetings/solution-middleburg/"
     },
     {
       "id": "na-alive-n-kickin-84573",

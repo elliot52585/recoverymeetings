@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "nashville",
-    "generated": "2026-12-30T15:21:09.906Z",
+    "generated": "2026-12-31T15:31:03.887Z",
     "seed": false,
     "counts": {
       "AA": 872,
@@ -9294,6 +9294,31 @@
       "source": "https://aanashville.org/meetings/040nor21900/"
     },
     {
+      "id": "aa-ridgetop-basics-d2-1800",
+      "fellowship": "AA",
+      "name": "Ridgetop Basics Group",
+      "day": 2,
+      "time": "18:00",
+      "endTime": "19:00",
+      "types": [
+        "Discussion",
+        "Open"
+      ],
+      "online": false,
+      "hybrid": true,
+      "conferenceUrl": "https://zoom.us/j/108457932?pwd=ODdHdHlKT2w5aXZaWFM0aVIyS09qQT09",
+      "venue": "Luton United Methodist Church",
+      "address": "Lutons Cemetery",
+      "city": null,
+      "state": "TN",
+      "zip": null,
+      "lat": 36.3734223,
+      "lng": -86.7471822,
+      "region": "Goodlettsville",
+      "notes": "ID: 108 457 932\nPW: ridgetop",
+      "source": "https://aanashville.org/meetings/ridgetop-basics/"
+    },
+    {
       "id": "aa-043saf21800-d2-1800",
       "fellowship": "AA",
       "name": "Safe Harbor Group",
@@ -10602,31 +10627,6 @@
       "region": "Pulaski",
       "notes": "ID: 889 131 0346\nPW: 085607",
       "source": "https://aanashville.org/meetings/pulaski-group-2/"
-    },
-    {
-      "id": "aa-ridgetop-basics-d2-1900",
-      "fellowship": "AA",
-      "name": "Ridgetop Basics Group",
-      "day": 2,
-      "time": "19:00",
-      "endTime": "20:00",
-      "types": [
-        "Discussion",
-        "Open"
-      ],
-      "online": false,
-      "hybrid": true,
-      "conferenceUrl": "https://zoom.us/j/108457932?pwd=ODdHdHlKT2w5aXZaWFM0aVIyS09qQT09",
-      "venue": "Luton United Methodist Church",
-      "address": "Lutons Cemetery",
-      "city": null,
-      "state": "TN",
-      "zip": null,
-      "lat": 36.3734223,
-      "lng": -86.7471822,
-      "region": "Goodlettsville",
-      "notes": "ID: 108 457 932\nPW: ridgetop",
-      "source": "https://aanashville.org/meetings/ridgetop-basics/"
     },
     {
       "id": "aa-roots-in-recovery-6-d2-1900",
