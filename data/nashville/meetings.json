@@ -1,7 +1,7 @@
 {
   "meta": {
     "city": "nashville",
-    "generated": "2026-12-31T15:31:03.887Z",
+    "generated": "2027-01-01T15:55:57.402Z",
     "seed": false,
     "counts": {
       "AA": 872,
@@ -8137,7 +8137,7 @@
       "lat": 36.1680972,
       "lng": -86.8195133,
       "region": "Nashville",
-      "notes": "WILL NOT MEET ON 12/29/2026",
+      "notes": null,
       "source": "https://nanashville.org/meetings/"
     },
     {
@@ -16085,7 +16085,7 @@
       "lat": 36.1680972,
       "lng": -86.8195133,
       "region": "Nashville",
-      "notes": "WILL NOT MEET ON 12/24/2026 OR 12/31/2026",
+      "notes": null,
       "source": "https://nanashville.org/meetings/"
     },
     {
